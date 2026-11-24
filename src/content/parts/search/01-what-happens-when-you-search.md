@@ -9,7 +9,7 @@ description: "Before we touch the dropdown that appears while you type, let's lo
 <h2>Search is just a URL</h2>
 <p>On every Shopify store there is a page at <code>/search</code>. You can use it without any search box at all. Paste this into your browser:</p>
 
-<pre><code>https://waxlondon.com/search?q=overshirt&amp;type=product</code></pre>
+<pre><code>https://your-store.com/search?q=overshirt&amp;type=product</code></pre>
 
 <p>That's the whole search. The bits after the <code>?</code> are called <strong>query parameters</strong>, and each one tells Shopify something:</p>
 <ul>
@@ -52,7 +52,7 @@ description: "Before we touch the dropdown that appears while you type, let's lo
 <p>Keep <code>search.terms</code> in mind. It plays a big part in the bug later, because it holds <em>exactly</em> what was in the URL, including any odd characters.</p>
 <h2>Try it yourself</h2>
 <ol class="steps">
-<li>Open <code>waxlondon.com/search?q=jumper&amp;type=product</code>.</li>
+<li>Open <code>your-store.com/search?q=jumper&amp;type=product</code>.</li>
 <li>Note the result count at the top.</li>
 <li>Remove <code>&amp;type=product</code> from the URL and reload. You may see journal articles mixed in.</li>
 </ol>

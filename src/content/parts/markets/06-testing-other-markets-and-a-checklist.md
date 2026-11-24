@@ -34,4 +34,4 @@ description: "You can't test a German, Arabic, US-dollar storefront by looking a
 <li><strong>Logical CSS properties</strong>, mirrored directional icons, <code>&lt;bdi&gt;</code> for prices.</li>
 <li><strong>Test each market</strong> through its own selector and URL.</li>
 </ul>
-<p>That's the series. That completes level 4. Next on the path, level 5: <a href="../../blocks/section-blocks-vs-theme-blocks/">Theme blocks</a>.</p>
+<p>That's the series. Next on the path: <a href="../../plans/what-a-selling-plan-is/">Selling plans</a>.</p>

@@ -12,7 +12,7 @@ description: "Getting the right products into the results is one problem. Gettin
 <li><strong>Matching:</strong> which products count as results at all? This gives you <code>search.results_count</code>.</li>
 <li><strong>Ranking:</strong> in what order? This is the order of <code>search.results</code>.</li>
 </ol>
-<p>A healthy search has a sensible count <em>and</em> a sensible order. When we investigated Wax London we found one problem in each pass, and they had different causes.</p>
+<p>A healthy search has a sensible count <em>and</em> a sensible order. When we investigated a client store we found one problem in each pass, and they had different causes.</p>
 <h2>What Shopify looks at</h2>
 <p>Shopify searches a product's title, product type, vendor, tags, variant titles and SKUs, and the description. It also does some fuzzy matching: it allows small typos and matches close word forms. That's why searching <code>mars</code> also returns "Marsden" and even "Maroon". The words are close in spelling.</p>
 <p>Shopify then scores each match and sorts by that score. The exact formula isn't public, and it changes as Shopify improves it. Newer products, popularity and which field the word matched in can all play a part.</p>

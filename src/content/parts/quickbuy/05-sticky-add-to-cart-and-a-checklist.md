@@ -57,4 +57,4 @@ new IntersectionObserver(([entry]) =&gt; {
 <li><strong>The sticky bar submits the main form</strong> with the <code>form</code> attribute.</li>
 <li><strong>Every quick control has a real link</strong> underneath.</li>
 </ul>
-<p>That's the series. Next on the path: <a href="../../stock/what-a-theme-knows-about-stock/">Stock and pickup availability</a>.</p>
+<p>That's the series. Next on the path: <a href="../../recent/remembering-what-was-viewed/">Recently viewed</a>.</p>

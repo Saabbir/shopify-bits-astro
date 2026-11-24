@@ -55,4 +55,4 @@ window.addEventListener('pagehide', () =&gt; {
 <li><strong>Remember loaded pages and scroll</strong> for the Back button.</li>
 <li><strong>Keep real page links in the HTML</strong> for search engines and no-JavaScript.</li>
 </ul>
-<p>That's the series. Next on the path: <a href="../../upsells/where-recommendations-come-from/">Upsells and recommendations</a>.</p>
+<p>That's the series. Next on the path: <a href="../../stock/what-a-theme-knows-about-stock/">Stock and pickup availability</a>.</p>

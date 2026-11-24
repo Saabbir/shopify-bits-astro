@@ -3,7 +3,7 @@
     {
       "n": 1,
       "title": "Fundamentals",
-      "blurb": "Liquid, Shopify objects and theme content. Very little JavaScript."
+      "blurb": "Navigation, product content and media, then the search bug that needs JavaScript."
     },
     {
       "n": 2,
@@ -18,7 +18,7 @@
     {
       "n": 4,
       "title": "Advanced commerce",
-      "blurb": "Subscriptions, B2B rules, and selling in other countries and languages."
+      "blurb": "Selling in other countries and languages, then subscriptions and B2B quantity rules."
     },
     {
       "n": 5,
@@ -30,17 +30,17 @@
     {
       "id": "foundations",
       "title": "Foundations",
-      "blurb": "How a theme talks to Shopify without reloading the page."
+      "blurb": "Section rendering, the Ajax API, and the block architecture of newer themes."
     },
     {
       "id": "discovery",
       "title": "Collections and discovery",
-      "blurb": "Helping shoppers find things: search, filters, pages of results."
+      "blurb": "Navigation, search, filters, and pages of results."
     },
     {
       "id": "product",
       "title": "Product page",
-      "blurb": "Variants, swatches, media and the content around them."
+      "blurb": "Product content, media, variants and swatches."
     },
     {
       "id": "buying",
@@ -65,12 +65,12 @@
   ],
   "series": [
     {
-      "id": "search",
+      "id": "menus",
       "level": 1,
       "track": "discovery",
-      "title": "Search, step by step",
-      "blurb": "From the plain /search URL to predictive search, prefix matching, ranking and a real \"520 results\" bug.",
-      "tagline": "Six short parts, starting from zero and ending at the Wax London \"520 results\" bug."
+      "title": "Menus and the header",
+      "blurb": "Link lists, accessible dropdowns, a mega menu with images and promos, a sticky header and the mobile drawer.",
+      "tagline": "Five short parts on navigation that works for mouse, keyboard and thumb."
     },
     {
       "id": "content",
@@ -89,12 +89,12 @@
       "tagline": "Six short parts on galleries that look sharp and load fast."
     },
     {
-      "id": "menus",
+      "id": "search",
       "level": 1,
       "track": "discovery",
-      "title": "Menus and the header",
-      "blurb": "Link lists, accessible dropdowns, a mega menu with images and promos, a sticky header and the mobile drawer.",
-      "tagline": "Five short parts on navigation that works for mouse, keyboard and thumb."
+      "title": "Search, step by step",
+      "blurb": "From the plain /search URL to predictive search, prefix matching, ranking and a real \"520 results\" bug.",
+      "tagline": "Six short parts, starting from zero and ending at a real \"520 results\" bug."
     },
     {
       "id": "cart",
@@ -153,6 +153,14 @@
       "tagline": "Five short parts on everything after the first page of results."
     },
     {
+      "id": "stock",
+      "level": 3,
+      "track": "buying",
+      "title": "Stock and pickup availability",
+      "blurb": "What the theme knows about stock, honest stock messages, in-store pickup, and back-in-stock requests.",
+      "tagline": "Four short parts on telling shoppers the truth about stock."
+    },
+    {
       "id": "upsells",
       "level": 3,
       "track": "buying",
@@ -167,14 +175,6 @@
       "title": "Quick buy and quick view",
       "blurb": "Quick add, sizes on the card, a quick view dialog that reuses the product snippets, and a sticky add-to-cart bar.",
       "tagline": "Five short parts on buying without leaving the collection page."
-    },
-    {
-      "id": "stock",
-      "level": 3,
-      "track": "buying",
-      "title": "Stock and pickup availability",
-      "blurb": "What the theme knows about stock, honest stock messages, in-store pickup, and back-in-stock requests.",
-      "tagline": "Four short parts on telling shoppers the truth about stock."
     },
     {
       "id": "recent",
@@ -201,6 +201,14 @@
       "tagline": "Five short parts on the small pieces every theme needs."
     },
     {
+      "id": "markets",
+      "level": 4,
+      "track": "marketing",
+      "title": "Markets, languages and RTL",
+      "blurb": "Markets from the theme’s side, the localization form, locale files and t, translated content, right-to-left layouts.",
+      "tagline": "Six short parts on selling in other countries, currencies and languages."
+    },
+    {
       "id": "plans",
       "level": 4,
       "track": "buying",
@@ -215,14 +223,6 @@
       "title": "Quantity rules and volume pricing",
       "blurb": "B2B minimums, maximums and steps; price breaks; rules in the cart; a quick order list.",
       "tagline": "Four short parts on selling in sixes, dozens and pallets."
-    },
-    {
-      "id": "markets",
-      "level": 4,
-      "track": "marketing",
-      "title": "Markets, languages and RTL",
-      "blurb": "Markets from the theme’s side, the localization form, locale files and t, translated content, right-to-left layouts.",
-      "tagline": "Six short parts on selling in other countries, currencies and languages."
     },
     {
       "id": "blocks",

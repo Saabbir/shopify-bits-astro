@@ -82,4 +82,4 @@ description: "Wholesale buyers don't want to pick one size at a time. A quick or
 <li><strong>Quick order lists paginate variants</strong> and send one <code>update.js</code>.</li>
 <li><strong>The cart is the final word</strong>; handle its errors.</li>
 </ul>
-<p>That's the series. Next on the path: <a href="../../markets/markets-from-the-themes-side/">Markets, languages and RTL</a>.</p>
+<p>That's the series. That completes level 4. Next on the path, level 5: <a href="../../blocks/section-blocks-vs-theme-blocks/">Theme blocks</a>.</p>

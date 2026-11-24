@@ -63,4 +63,4 @@ description: "On a phone, the whole menu moves into a drawer. Nested levels beco
 <li><strong>Sticky header: hide on scroll down, never while focused, expose <code>--header-height</code>.</strong></li>
 <li><strong>Mobile drawer: <code>&lt;dialog&gt;</code>, panels per level, "All …" links.</strong></li>
 </ul>
-<p>That's the series. That completes level 1. Next on the path, level 2: <a href="../../cart/what-a-cart-really-is/">The Cart API</a>.</p>
+<p>That's the series. Next on the path: <a href="../../content/metafields-and-metaobjects/">Product content with metafields</a>.</p>

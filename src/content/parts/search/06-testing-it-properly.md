@@ -9,10 +9,10 @@ description: "A fix isn't done until you've watched it work on a real store. Her
 <h2>1. Put the fix on a draft theme</h2>
 <p>The live theme is published from <code>main</code>, so we never test there. Instead we pushed the branch as a new, <strong>unpublished</strong> theme:</p>
 
-<pre><code>shopify theme push --store wax-london.myshopify.com \
+<pre><code>shopify theme push --store your-store.myshopify.com \
   --unpublished --theme "Search Results [141]"</code></pre>
 
-<p>That gives a preview link like <code>?preview_theme_id=179061784952</code>. Anyone with the link sees the draft, and real shoppers keep seeing the live theme.</p>
+<p>That gives a preview link like <code>?preview_theme_id=123456789012</code>. Anyone with the link sees the draft, and real shoppers keep seeing the live theme.</p>
 <div class="note"><strong>Watch out for the preview cookie</strong>Opening a preview link sets a cookie, so your browser keeps showing that draft theme on the live domain. During this investigation the first test ran on an old draft by accident. Always check the black bar at the bottom of the page (it names the theme), or run <code>Shopify.theme.name</code> in the browser console.</div>
 <h2>2. Test it the way a shopper would</h2>
 <ol class="steps">
@@ -44,4 +44,4 @@ description: "A fix isn't done until you've watched it work on a real store. Her
 <li><strong>Check git history.</strong> If the theme hasn't changed, the cause is outside it: Shopify, an app, or the product data.</li>
 <li><strong>Prefer documented options to special characters.</strong> They're far less likely to change underneath you.</li>
 </ul>
-<p>That's the series. You now know the whole path: the search URL, the dropdown, partial words, ranking, the bug and how to prove a fix. Next on the path: <a href="../../content/metafields-and-metaobjects/">Product content with metafields</a>.</p>
+<p>That's the series. You now know the whole path: the search URL, the dropdown, partial words, ranking, the bug and how to prove a fix. That completes level 1. Next on the path, level 2: <a href="../../cart/what-a-cart-really-is/">The Cart API</a>.</p>

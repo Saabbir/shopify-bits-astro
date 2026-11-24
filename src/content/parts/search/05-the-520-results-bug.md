@@ -2,7 +2,7 @@
 title: "The 520 results bug"
 part: 5
 eyebrow: "Part 5 of 6 · The bug"
-heading: "The Wax London \"520 results\" bug"
+heading: "The \"520 results\" bug"
 lede: "Now everything clicks into place. Here's what the client saw, how we tracked it down step by step, what changed, and how we fixed it."
 description: "Now everything clicks into place. Here's what the client saw, how we tracked it down step by step, what changed, and how we fixed it."
 ---

@@ -65,4 +65,4 @@ description: "This series ends with content: the store's journal, and the lookbo
 <li><strong>Blogs paginate and filter by tag</strong> with Shopify's own URLs.</li>
 <li><strong>Lookbooks reuse</strong> hotspots, product lists and quick buy.</li>
 </ul>
-<p>That's the series. That completes level 3. Next on the path, level 4: <a href="../../plans/what-a-selling-plan-is/">Selling plans</a>.</p>
+<p>That's the series. That completes level 3. Next on the path, level 4: <a href="../../markets/markets-from-the-themes-side/">Markets, languages and RTL</a>.</p>
