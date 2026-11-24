@@ -1,0 +1,20 @@
+{
+  "name": "shopify-bits",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.6",
+    "astro": "^7.4.13"
+  },
+  "description": "Shopify Bits: step-by-step series on how Shopify themes really work.",
+  "engines": {
+    "node": ">=22.23.4"
+  }
+}

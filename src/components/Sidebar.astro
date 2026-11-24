@@ -1,0 +1,55 @@
+---
+import { levels, url, seriesUrl, partUrl, partKey, partsOf, series as allSeries, type Series } from '../lib/site';
+
+interface Props {
+  series?: Series;          // set on series and part pages
+  currentKey?: string;      // the part being read, e.g. "cart-3"
+}
+const { series, currentKey } = Astro.props;
+const siteTagline = 'Shopify theme internals, one small series at a time.';
+const parts = series ? await partsOf(series.id) : [];
+const firstParts = Object.fromEntries(await Promise.all(allSeries.map(async (s) => [s.id, (await partsOf(s.id))[0]])));
+const counts = Object.fromEntries(await Promise.all(allSeries.map(async (s) => [s.id, (await partsOf(s.id)).length])));
+let n = 0;
+---
+<nav class="index" aria-label="Series">
+  <a class="brand" href={url('')}>Shopify <mark>Bits</mark></a>
+  <p class="tagline">{series ? series.tagline : siteTagline}</p>
+  <div class="site-search" role="search">
+    <label for="site-search" class="visually-hidden">Search all parts</label>
+    <input id="site-search" type="search" placeholder="Search all parts" autocomplete="off" spellcheck="false" />
+    <p id="search-status" class="search-status" aria-live="polite"></p>
+  </div>
+  {series && (
+    <>
+      <p class="crumb" id="crumb"><a href={url('')}>← All series</a></p>
+      <p class="series-name" id="series-name"><a href={seriesUrl(series.id)}>{series.title}</a></p>
+    </>
+  )}
+  <ol id="toc">
+    {series
+      ? parts.map((p, i) => (
+          <li>
+            <a href={partUrl(p)} data-key={partKey(p)} aria-current={partKey(p) === currentKey ? 'page' : undefined}>
+              <span class="n">{String(i + 1).padStart(2, '0')}</span><span>{p.data.title}</span>
+            </a>
+          </li>
+        ))
+      : levels.map((l) => (
+          <>
+            <li class="track-head">Level {l.n} · {l.title}</li>
+            {allSeries.filter((s) => s.level === l.n).map((s) => {
+              n += 1;
+              return (
+                <li>
+                  <a href={partUrl(firstParts[s.id])} data-series={s.id} data-total={counts[s.id]}>
+                    <span class="n">{String(n).padStart(2, '0')}</span><span>{s.title}</span>
+                  </a>
+                </li>
+              );
+            })}
+          </>
+        ))}
+  </ol>
+  <ol id="search-results" hidden></ol>
+</nav>

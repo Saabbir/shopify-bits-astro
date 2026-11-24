@@ -1,0 +1,81 @@
+---
+import Base from '../layouts/Base.astro';
+import Sidebar from '../components/Sidebar.astro';
+import { levels, tracks, series, partsOf, partUrl, allParts, url } from '../lib/site';
+import legacy from '../data/legacy-hashes.json';
+
+const total = (await allParts()).length;
+const info = Object.fromEntries(await Promise.all(series.map(async (s) => {
+  const parts = await partsOf(s.id);
+  return [s.id, { first: partUrl(parts[0]), urls: parts.map(partUrl), count: parts.length }];
+})));
+const levelOf = (n: number) => levels.find((l) => l.n === n)!;
+let n = 0;
+const legacyUrls = Object.fromEntries(Object.entries(legacy).map(([k, v]) => [k, url(v as string)]));
+---
+<Base title="Shopify Bits" description="Short, step-by-step series on how Shopify themes really work, from Liquid fundamentals to building client themes on Horizon." type="website">
+  <Sidebar slot="sidebar" />
+  <article class="view">
+    <p class="eyebrow">Shopify Bits · The library</p>
+    <h1>How Shopify themes really work, one bit at a time</h1>
+    <p class="lede">Short, step-by-step series on the parts of a Shopify theme that nobody explains properly. Each one starts from a plain URL you can open in your browser and ends with something you can ship, debug or explain to a client.</p>
+    <p class="resume" id="resume" hidden></p>
+
+    <h2>The learning path</h2>
+    <p>The series run from fundamentals to advanced, and Next at the end of each one takes you to the next. New to Shopify themes? Start at level 1. Already comfortable with Liquid? Jump to level 2, which almost every later series builds on.</p>
+    <div class="path">
+      {levels.map((l) => (
+        <div class="lvl">
+          <div><small>Level {l.n}</small><b>{l.title}</b><p>{l.blurb}</p></div>
+          <ol>
+            {series.filter((s) => s.level === l.n).map((s) => {
+              n += 1;
+              return <li value={n}><a href={info[s.id].first} data-series={s.id} data-total={info[s.id].count}>{s.title}</a></li>;
+            })}
+          </ol>
+        </div>
+      ))}
+    </div>
+
+    <h2>Browse by topic</h2>
+    {tracks.map((t) => {
+      const list = series.filter((s) => s.track === t.id);
+      return list.length > 0 && (
+        <section class="track">
+          <h3>{t.title}</h3>
+          <p>{t.blurb}</p>
+          <div class="shelf">
+            {list.map((s) => {
+              const label = `Level ${s.level} · ${info[s.id].count} parts`;
+              const partAttrs = Object.fromEntries(info[s.id].urls.map((u: string, i: number) => [`data-part${i + 1}`, u]));
+              return (
+                <a class="card" href={info[s.id].first} data-series={s.id} data-total={info[s.id].count} data-label={label} {...partAttrs}>
+                  <span class="k">{label}</span>
+                  <b>{s.title}</b>
+                  <p>{s.blurb}</p>
+                  <span class="go">Start reading →</span>
+                </a>
+              );
+            })}
+          </div>
+        </section>
+      );
+    })}
+    <p class="progress-tools" id="progress-tools" data-total={total} hidden></p>
+
+    <h2>How every series is written</h2>
+    <ul>
+      <li><strong>Start from zero.</strong> Part 1 always begins with something you can try on any live store, with no code.</li>
+      <li><strong>One idea per part.</strong> Each part is a short read. If a part needs two big ideas, it becomes two parts.</li>
+      <li><strong>Real theme code, trimmed.</strong> Every snippet names the file it lives in, so you can find the same thing in your own theme.</li>
+      <li><strong>End with a checklist.</strong> The last part of each series is the one you come back to when something breaks.</li>
+    </ul>
+    <div class="note"><strong>A growing shelf</strong>{series.length} series, {total} parts, in {levels.length} levels. Search every part from the box in the sidebar, and your browser remembers which parts you've read.</div>
+  </article>
+
+  <!-- Links from the old single-page version (#cart-3) go to the matching page -->
+  <script is:inline define:vars={{ legacyUrls }}>
+    const id = location.hash.slice(1).replace(/^part-(\d)$/, 'search-$1');
+    if (legacyUrls[id]) location.replace(legacyUrls[id]);
+  </script>
+</Base>

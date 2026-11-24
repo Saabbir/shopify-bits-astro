@@ -1,0 +1,40 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Sidebar from '../../components/Sidebar.astro';
+import Pager from '../../components/Pager.astro';
+import { allParts, seriesIdOf, slugOf, partUrl, partKey, seriesById, seriesUrl, url, plainText, type Part } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const parts = await allParts();
+  return parts.map((entry, i) => ({
+    params: { series: seriesIdOf(entry), slug: slugOf(entry) },
+    props: { entry, prev: parts[i - 1], next: parts[i + 1] }
+  }));
+}
+interface Props { entry: Part; prev?: Part; next?: Part }
+const { entry, prev, next } = Astro.props;
+const { Content } = await render(entry);
+const sid = seriesIdOf(entry);
+const s = seriesById(sid);
+const sameSeries = (p?: Part) => !!p && seriesIdOf(p) === sid;
+const prevLink = sameSeries(prev)
+  ? { href: partUrl(prev!), label: '← Previous', title: prev!.data.title }
+  : { href: seriesUrl(sid), label: '← Series overview', title: s.title };
+const nextLink = next
+  ? sameSeries(next)
+    ? { href: partUrl(next), label: 'Next →', title: next.data.title }
+    : { href: partUrl(next), label: 'Next series →', title: seriesById(seriesIdOf(next)).title }
+  : { href: url(''), label: 'Done →', title: 'All series' };
+const description = entry.data.description ?? plainText(entry.data.lede);
+---
+<Base title={entry.data.title} description={description} partKey={partKey(entry)}>
+  <Sidebar slot="sidebar" series={s} currentKey={partKey(entry)} />
+  <article class="view">
+    {entry.data.eyebrow && <p class="eyebrow">{entry.data.eyebrow}</p>}
+    <h1 set:html={entry.data.heading ?? entry.data.title} />
+    {entry.data.lede && <p class="lede" set:html={entry.data.lede} />}
+    <Content />
+  </article>
+  <Pager prev={prevLink} next={nextLink} />
+</Base>

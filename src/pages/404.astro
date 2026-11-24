@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import Sidebar from '../components/Sidebar.astro';
+import { url } from '../lib/site';
+---
+<Base title="Page not found" description="This page doesn't exist on Shopify Bits." type="website">
+  <Sidebar slot="sidebar" />
+  <article class="view">
+    <p class="eyebrow">404</p>
+    <h1>That page isn't here</h1>
+    <p class="lede">It may have moved when the site was reorganised. Search from the box in the sidebar, or start from the learning path.</p>
+    <p><a class="btn" href={url('')}>Go to all series →</a></p>
+  </article>
+</Base>

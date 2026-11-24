@@ -1,0 +1,260 @@
+{
+  "levels": [
+    {
+      "n": 1,
+      "title": "Fundamentals",
+      "blurb": "Liquid, Shopify objects and theme content. Very little JavaScript."
+    },
+    {
+      "n": 2,
+      "title": "Talking to Shopify",
+      "blurb": "The Cart, Section Rendering and Ajax APIs that every interactive feature uses."
+    },
+    {
+      "n": 3,
+      "title": "Building store features",
+      "blurb": "Product page, collection page and cart features, built on those APIs."
+    },
+    {
+      "n": 4,
+      "title": "Advanced commerce",
+      "blurb": "Subscriptions, B2B rules, and selling in other countries and languages."
+    },
+    {
+      "n": 5,
+      "title": "Architecture and practice",
+      "blurb": "Theme blocks, security, performance, and a full client build on Horizon."
+    }
+  ],
+  "tracks": [
+    {
+      "id": "foundations",
+      "title": "Foundations",
+      "blurb": "How a theme talks to Shopify without reloading the page."
+    },
+    {
+      "id": "discovery",
+      "title": "Collections and discovery",
+      "blurb": "Helping shoppers find things: search, filters, pages of results."
+    },
+    {
+      "id": "product",
+      "title": "Product page",
+      "blurb": "Variants, swatches, media and the content around them."
+    },
+    {
+      "id": "buying",
+      "title": "Cart and buying",
+      "blurb": "From the add-to-cart button to the cart drawer."
+    },
+    {
+      "id": "marketing",
+      "title": "Marketing and international",
+      "blurb": "Promotions, personal touches and selling in other languages."
+    },
+    {
+      "id": "quality",
+      "title": "Quality and craft",
+      "blurb": "Keeping themes safe and fast."
+    },
+    {
+      "id": "projects",
+      "title": "Client projects",
+      "blurb": "Building and maintaining themes for real merchants."
+    }
+  ],
+  "series": [
+    {
+      "id": "search",
+      "level": 1,
+      "track": "discovery",
+      "title": "Search, step by step",
+      "blurb": "From the plain /search URL to predictive search, prefix matching, ranking and a real \"520 results\" bug.",
+      "tagline": "Six short parts, starting from zero and ending at the Wax London \"520 results\" bug."
+    },
+    {
+      "id": "content",
+      "level": 1,
+      "track": "product",
+      "title": "Product content with metafields",
+      "blurb": "Metafields vs. metaobjects, shared size charts, tabs from dynamic sources, ingredients and nutrition, and an FAQ page.",
+      "tagline": "Five short parts on everything a product needs beyond its description."
+    },
+    {
+      "id": "media",
+      "level": 1,
+      "track": "product",
+      "title": "Product media",
+      "blurb": "Images, video and 3D; image_url and image_tag; the gallery and variant images; zoom, rollover, hotspots and before/after.",
+      "tagline": "Six short parts on galleries that look sharp and load fast."
+    },
+    {
+      "id": "menus",
+      "level": 1,
+      "track": "discovery",
+      "title": "Menus and the header",
+      "blurb": "Link lists, accessible dropdowns, a mega menu with images and promos, a sticky header and the mobile drawer.",
+      "tagline": "Five short parts on navigation that works for mouse, keyboard and thumb."
+    },
+    {
+      "id": "cart",
+      "level": 2,
+      "track": "buying",
+      "title": "The Cart API",
+      "blurb": "Read, add, change and remove with the Ajax Cart API, then refresh the drawer in one request.",
+      "tagline": "Six short parts, from the cart cookie to a drawer that never shows stale data."
+    },
+    {
+      "id": "sections",
+      "level": 2,
+      "track": "foundations",
+      "title": "The Section Rendering API",
+      "blurb": "Ask Shopify for one section’s HTML. The engine under variant pickers, filters, predictive search and every modern cart drawer.",
+      "tagline": "Six short parts on asking Shopify for one section’s HTML, and putting it to work."
+    },
+    {
+      "id": "ajax",
+      "level": 2,
+      "track": "foundations",
+      "title": "The rest of the Ajax API",
+      "blurb": "product.js, the predictive search API, alternate templates, and the rules every request should follow.",
+      "tagline": "Five short parts on the JSON endpoints that aren’t the cart, and the rules that apply to all of them."
+    },
+    {
+      "id": "variants",
+      "level": 3,
+      "track": "product",
+      "title": "The variant switcher",
+      "blurb": "Options, values and variants; options_with_values; switching with option_values; sold-out states; combined listings.",
+      "tagline": "Six short parts on a variant picker that stays fast with 2,048 variants."
+    },
+    {
+      "id": "swatches",
+      "level": 3,
+      "track": "product",
+      "title": "Color swatches",
+      "blurb": "Native swatch data from category metafields, a swatch snippet, swatches in the picker, on product cards and in filters.",
+      "tagline": "Five short parts on turning option values into colours, without guessing."
+    },
+    {
+      "id": "filters",
+      "level": 3,
+      "track": "discovery",
+      "title": "Filtering and sorting",
+      "blurb": "Filter URL parameters, the filter objects, a GET form, sort options, instant updates and mobile drawers.",
+      "tagline": "Six short parts, from a filter URL you can type to an instant, accessible filter drawer."
+    },
+    {
+      "id": "pagination",
+      "level": 3,
+      "track": "discovery",
+      "title": "Pagination, load more and infinite scroll",
+      "blurb": "The paginate tag and its limits, numbered pages, load more, infinite scroll, the Back button and SEO.",
+      "tagline": "Five short parts on everything after the first page of results."
+    },
+    {
+      "id": "upsells",
+      "level": 3,
+      "track": "buying",
+      "title": "Upsells and recommendations",
+      "blurb": "The Product Recommendations API, related vs. complementary, drawer upsells and one-click add.",
+      "tagline": "Six short parts, from Shopify’s own recommendations to a one-click add in the cart drawer."
+    },
+    {
+      "id": "quickbuy",
+      "level": 3,
+      "track": "buying",
+      "title": "Quick buy and quick view",
+      "blurb": "Quick add, sizes on the card, a quick view dialog that reuses the product snippets, and a sticky add-to-cart bar.",
+      "tagline": "Five short parts on buying without leaving the collection page."
+    },
+    {
+      "id": "stock",
+      "level": 3,
+      "track": "buying",
+      "title": "Stock and pickup availability",
+      "blurb": "What the theme knows about stock, honest stock messages, in-store pickup, and back-in-stock requests.",
+      "tagline": "Four short parts on telling shoppers the truth about stock."
+    },
+    {
+      "id": "recent",
+      "level": 3,
+      "track": "marketing",
+      "title": "Recently viewed",
+      "blurb": "Remembering handles in the browser, rendering real product cards, where to show them, and consent.",
+      "tagline": "Four short parts on a recently viewed row that respects the shopper."
+    },
+    {
+      "id": "badges",
+      "level": 3,
+      "track": "marketing",
+      "title": "Badges, banners and countdowns",
+      "blurb": "Badges from product data, announcement bars, considerate popups, honest countdowns, promo tiles and press.",
+      "tagline": "Five short parts on promotions that stay truthful and out of the way."
+    },
+    {
+      "id": "forms",
+      "level": 3,
+      "track": "marketing",
+      "title": "Forms and theme UI patterns",
+      "blurb": "Contact and newsletter forms, an accessible slideshow, considerate animation, blogs and lookbooks.",
+      "tagline": "Five short parts on the small pieces every theme needs."
+    },
+    {
+      "id": "plans",
+      "level": 4,
+      "track": "buying",
+      "title": "Selling plans",
+      "blurb": "Subscriptions, pre-orders and try before you buy: the Liquid objects, the picker, prices and the cart line.",
+      "tagline": "Six short parts on subscriptions and other purchase options, from the Liquid objects to the cart line."
+    },
+    {
+      "id": "quantity",
+      "level": 4,
+      "track": "buying",
+      "title": "Quantity rules and volume pricing",
+      "blurb": "B2B minimums, maximums and steps; price breaks; rules in the cart; a quick order list.",
+      "tagline": "Four short parts on selling in sixes, dozens and pallets."
+    },
+    {
+      "id": "markets",
+      "level": 4,
+      "track": "marketing",
+      "title": "Markets, languages and RTL",
+      "blurb": "Markets from the theme’s side, the localization form, locale files and t, translated content, right-to-left layouts.",
+      "tagline": "Six short parts on selling in other countries, currencies and languages."
+    },
+    {
+      "id": "blocks",
+      "level": 5,
+      "track": "foundations",
+      "title": "Theme blocks",
+      "blurb": "The blocks/ folder, nesting and presets, private and static blocks, closest.product, and LiquidDoc.",
+      "tagline": "Six short parts on the block-based architecture of newer Shopify themes."
+    },
+    {
+      "id": "security",
+      "level": 5,
+      "track": "quality",
+      "title": "Theme security",
+      "blurb": "Escaping for every context, values shoppers control, safe JavaScript, third-party scripts, checkout and secrets.",
+      "tagline": "Five short parts on keeping a storefront from being turned against its shoppers."
+    },
+    {
+      "id": "performance",
+      "level": 5,
+      "track": "quality",
+      "title": "Performance and Core Web Vitals",
+      "blurb": "Measuring, faster Liquid, the main image, CSS, fonts and JavaScript, and auditing apps.",
+      "tagline": "Five short parts on themes that load fast for real shoppers."
+    },
+    {
+      "id": "horizon",
+      "level": 5,
+      "track": "projects",
+      "title": "Client themes from Figma, on Horizon",
+      "blurb": "Horizon’s licence, project setup, auditing a Figma design, design tokens, custom sections, safe overrides, updates and handover.",
+      "tagline": "Seven short parts on building a merchant’s custom theme on Horizon without losing its updates."
+    }
+  ]
+}

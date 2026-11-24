@@ -1,0 +1,40 @@
+---
+import Base from '../../layouts/Base.astro';
+import Sidebar from '../../components/Sidebar.astro';
+import Pager from '../../components/Pager.astro';
+import { series, levels, tracks, partsOf, partUrl, seriesUrl, url, plainText } from '../../lib/site';
+
+export function getStaticPaths() {
+  return series.map((s) => ({ params: { series: s.id }, props: { id: s.id } }));
+}
+const { id } = Astro.props;
+const i = series.findIndex((s) => s.id === id);
+const s = series[i];
+const parts = await partsOf(id);
+const level = levels.find((l) => l.n === s.level)!;
+const track = tracks.find((t) => t.id === s.track)!;
+const prevSeries = series[i - 1];
+const nextSeries = series[i + 1];
+---
+<Base title={s.title} description={`${s.tagline} ${s.blurb}`}>
+  <Sidebar slot="sidebar" series={s} />
+  <article class="view">
+    <p class="eyebrow">Level {level.n} · {level.title} · {track.title}</p>
+    <h1>{s.title}</h1>
+    <p class="lede">{s.tagline}</p>
+    <p>{s.blurb}</p>
+    <ol class="series-parts">
+      {parts.map((p) => (
+        <li>
+          <a href={partUrl(p)} data-key={`${id}-${p.data.part}`}><span>{p.data.title}</span></a>
+          <p>{p.data.description ?? plainText(p.data.lede)}</p>
+        </li>
+      ))}
+    </ol>
+    <p><a class="btn" href={partUrl(parts[0])}>Start with Part 1 →</a></p>
+  </article>
+  <Pager
+    prev={prevSeries ? { href: seriesUrl(prevSeries.id), label: '← Previous series', title: prevSeries.title } : { href: url(''), label: '← Back to', title: 'All series' }}
+    next={nextSeries ? { href: seriesUrl(nextSeries.id), label: 'Next series →', title: nextSeries.title } : undefined}
+  />
+</Base>
