@@ -54,4 +54,4 @@ description: "Shopify doesn't send back-in-stock emails by itself. The theme can
 <li><strong>Pickup: filter by <code>pick_up_enabled</code></strong>, render for the selected variant only.</li>
 <li><strong>Back in stock needs an app</strong> for automatic emails; the contact form is a manual fallback.</li>
 </ul>
-<p>That's the series. Next on the path: <a href="../../upsells/where-recommendations-come-from/">Upsells and recommendations</a>.</p>
+<p>That's the series. Next on the path: <a href="../../fulfillment/how-an-order-gets-there/">Shipping, pickup and gift cards</a>.</p>

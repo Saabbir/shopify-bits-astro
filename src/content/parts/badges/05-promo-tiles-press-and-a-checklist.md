@@ -59,4 +59,4 @@ description: "A promo tile in the product grid and a row of \"As seen in\" logos
 <li><strong>Promo tiles on page 1 only.</strong></li>
 <li><strong>Press quotes are real and linked.</strong> Never invent testimonials.</li>
 </ul>
-<p>That's the series. Next on the path: <a href="../../forms/the-contact-form/">Forms and theme UI patterns</a>.</p>
+<p>That's the series. Next on the path: <a href="../../reviews/where-reviews-come-from/">Product reviews</a>.</p>

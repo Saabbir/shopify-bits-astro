@@ -45,4 +45,4 @@ description: "On many real stores, the theme isn't the slowest thing on the page
 <li><strong>Defer scripts; import features on first use; yield in heavy handlers.</strong></li>
 <li><strong>Audit apps and pixels;</strong> remove anti-flicker and leftovers; no fake speed apps.</li>
 </ul>
-<p>That's the series. Next on the path: <a href="../../horizon/why-start-from-horizon-and-the-rules/">Client themes from Figma, on Horizon</a>.</p>
+<p>That's the series. Next on the path: <a href="../../seo/titles-and-descriptions/">SEO</a>.</p>

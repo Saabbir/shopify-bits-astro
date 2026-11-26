@@ -34,4 +34,4 @@ description: "You can't test a German, Arabic, US-dollar storefront by looking a
 <li><strong>Logical CSS properties</strong>, mirrored directional icons, <code>&lt;bdi&gt;</code> for prices.</li>
 <li><strong>Test each market</strong> through its own selector and URL.</li>
 </ul>
-<p>That's the series. Next on the path: <a href="../../plans/what-a-selling-plan-is/">Selling plans</a>.</p>
+<p>That's the series. Next on the path: <a href="../../b2b/who-is-buying/">B2B companies and catalogs</a>.</p>

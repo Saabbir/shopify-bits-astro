@@ -2,7 +2,7 @@
 
 Short, step-by-step series on how Shopify themes really work, from Liquid fundamentals to building client themes on Horizon. Built with [Astro](https://astro.build): every part is its own page with its own URL, title and description.
 
-Twenty-four series, 129 parts, in five levels.
+Thirty series, 154 parts, in five levels.
 
 ## Running it
 

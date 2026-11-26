@@ -36,5 +36,5 @@ if (!seenRecently() &amp;&amp; !location.pathname.endsWith('/cart')) {
 popup.addEventListener('click', (event) =&gt; { if (event.target === popup) popup.close(); });</code></pre>
 
 <p>The date is recorded when the popup is shown, not when it's closed, so a shopper who navigates away without closing it isn't shown it again on the next page. Clicking the backdrop counts as the dialog itself, which is why <code>event.target === popup</code> closes it.</p>
-<p>The form inside is a newsletter form, which the next series, Forms and theme UI patterns, builds properly. If the shopper signs up, store a longer "seen" date, or never show it again.</p>
+<p>The form inside is a newsletter form, which the Forms series builds properly. If the shopper signs up, store a longer "seen" date, or never show it again.</p>
 <div class="note"><strong>Consent</strong>In regions where Shopify's cookie banner asks for consent, a remembered "seen" date is a small preference. Many stores treat it as necessary for the popup to work at all; check the store's privacy setup, as in the Recently viewed series.</div>

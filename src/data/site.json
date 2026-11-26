@@ -13,17 +13,17 @@
     {
       "n": 3,
       "title": "Building store features",
-      "blurb": "Product page, collection page and cart features, built on those APIs."
+      "blurb": "Product page, collection page, cart, reviews and accounts, built on those APIs."
     },
     {
       "n": 4,
       "title": "Advanced commerce",
-      "blurb": "Selling in other countries and languages, then subscriptions and B2B quantity rules."
+      "blurb": "Selling in other countries, then B2B companies, subscriptions and quantity rules."
     },
     {
       "n": 5,
       "title": "Architecture and practice",
-      "blurb": "Theme blocks, security, performance, and a full client build on Horizon."
+      "blurb": "Theme blocks, accessibility, security, performance, SEO, and a client build on Horizon."
     }
   ],
   "tracks": [
@@ -40,12 +40,12 @@
     {
       "id": "product",
       "title": "Product page",
-      "blurb": "Product content, media, variants and swatches."
+      "blurb": "Product content, media, variants, swatches and reviews."
     },
     {
       "id": "buying",
       "title": "Cart and buying",
-      "blurb": "From the add-to-cart button to the cart drawer."
+      "blurb": "The cart, fulfillment, and how a business customer buys."
     },
     {
       "id": "marketing",
@@ -55,7 +55,7 @@
     {
       "id": "quality",
       "title": "Quality and craft",
-      "blurb": "Keeping themes safe and fast."
+      "blurb": "Keeping themes accessible, safe, fast and findable."
     },
     {
       "id": "projects",
@@ -161,6 +161,14 @@
       "tagline": "Four short parts on telling shoppers the truth about stock."
     },
     {
+      "id": "fulfillment",
+      "level": 3,
+      "track": "buying",
+      "title": "Shipping, pickup and gift cards",
+      "blurb": "What the theme can truthfully say about shipping, pickup and local delivery, plus gift card recipients and lines that don't ship.",
+      "tagline": "Four short parts on getting an order to someone, without inventing a delivery promise."
+    },
+    {
       "id": "upsells",
       "level": 3,
       "track": "buying",
@@ -193,6 +201,14 @@
       "tagline": "Five short parts on promotions that stay truthful and out of the way."
     },
     {
+      "id": "reviews",
+      "level": 3,
+      "track": "product",
+      "title": "Product reviews",
+      "blurb": "Where a rating actually comes from, drawing the summary from metafields, and leaving the written reviews to the app.",
+      "tagline": "Four short parts on stars that render with the page, and a review list that stays in the app."
+    },
+    {
       "id": "forms",
       "level": 3,
       "track": "marketing",
@@ -201,12 +217,28 @@
       "tagline": "Five short parts on the small pieces every theme needs."
     },
     {
+      "id": "accounts",
+      "level": 3,
+      "track": "marketing",
+      "title": "Customer accounts",
+      "blurb": "The shopify-account component, what Liquid still knows about a signed-in customer, and why new themes don't ship the old customers templates.",
+      "tagline": "Four short parts on sign-in that lives outside the theme, and the customer object that doesn't."
+    },
+    {
       "id": "markets",
       "level": 4,
       "track": "marketing",
       "title": "Markets, languages and RTL",
       "blurb": "Markets from the theme’s side, the localization form, locale files and t, translated content, right-to-left layouts.",
       "tagline": "Six short parts on selling in other countries, currencies and languages."
+    },
+    {
+      "id": "b2b",
+      "level": 4,
+      "track": "buying",
+      "title": "B2B companies and catalogs",
+      "blurb": "Companies, locations, the location picker, and why the catalog price is already on variant.price.",
+      "tagline": "Four short parts on buying for a company location, before quantity rules and subscriptions."
     },
     {
       "id": "plans",
@@ -233,6 +265,14 @@
       "tagline": "Six short parts on the block-based architecture of newer Shopify themes."
     },
     {
+      "id": "accessibility",
+      "level": 5,
+      "track": "quality",
+      "title": "Accessibility",
+      "blurb": "Names, focus, dialogs, reduced motion and live announcements for the parts of the storefront the theme owns.",
+      "tagline": "Four short parts on the storefront bugs checkout will never fix for you."
+    },
+    {
       "id": "security",
       "level": 5,
       "track": "quality",
@@ -247,6 +287,14 @@
       "title": "Performance and Core Web Vitals",
       "blurb": "Measuring, faster Liquid, the main image, CSS, fonts and JavaScript, and auditing apps.",
       "tagline": "Five short parts on themes that load fast for real shoppers."
+    },
+    {
+      "id": "seo",
+      "level": 5,
+      "track": "quality",
+      "title": "SEO",
+      "blurb": "Titles, descriptions, canonical URLs, structured data, hreflang and the social image.",
+      "tagline": "Five short parts on the head of the page, and the tags Shopify already computes."
     },
     {
       "id": "horizon",
