@@ -1,7 +1,7 @@
 ---
 title: "What the theme is responsible for"
 part: 1
-eyebrow: "Part 1 of 4 · Responsibility"
+eyebrow: "Part 1 of 7 · Responsibility"
 heading: "The storefront is the part you can get wrong"
 lede: "Checkout, the payment sheet and the customer-account pages are Shopify's. The header, the product form, the cart drawer, filters and dialogs are yours, and that's where keyboard and screen-reader bugs live."
 description: "Checkout, the payment sheet and the customer-account pages are Shopify's. The header, the product form, the cart drawer, filters and dialogs are yours, and that's where keyboard and screen-reader bugs live."
@@ -21,4 +21,4 @@ description: "Checkout, the payment sheet and the customer-account pages are Sho
 <li>When it opens, does focus go inside, and when it closes, does focus go back?</li>
 <li>If it moves, can someone stop it, or is it still?</li>
 </ol>
-<p>If the answer to any of them is no, it isn't finished, even when it looks right in the design. Part 2 is the naming question, which is the one themes get wrong most often.</p>
+<p>If the answer to any of them is no, it isn't finished, even when it looks right in the design. Part 2 is the page those questions are asked of: landmarks, the skip link, and the one <code>h1</code>. Part 3 is the naming question, which is the one themes get wrong most often.</p>

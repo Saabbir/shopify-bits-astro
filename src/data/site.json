@@ -2,31 +2,41 @@
   "levels": [
     {
       "n": 1,
+      "title": "The languages",
+      "blurb": "The document, the CSS, the Liquid, the JavaScript, the custom elements, the accessibility checks, and the speed work a theme is written with."
+    },
+    {
+      "n": 2,
       "title": "Fundamentals",
       "blurb": "Navigation, product content and media, then the search bug that needs JavaScript."
     },
     {
-      "n": 2,
+      "n": 3,
       "title": "Talking to Shopify",
       "blurb": "The Cart, Section Rendering and Ajax APIs that every interactive feature uses."
     },
     {
-      "n": 3,
+      "n": 4,
       "title": "Building store features",
       "blurb": "Product page, collection page, cart, reviews and accounts, built on those APIs."
     },
     {
-      "n": 4,
+      "n": 5,
       "title": "Advanced commerce",
       "blurb": "Selling in other countries, then B2B companies, subscriptions and quantity rules."
     },
     {
-      "n": 5,
+      "n": 6,
       "title": "Architecture and practice",
-      "blurb": "Theme blocks, accessibility, security, performance, SEO, and a client build on Horizon."
+      "blurb": "Theme blocks, security, SEO, and a client build on Horizon."
     }
   ],
   "tracks": [
+    {
+      "id": "languages",
+      "title": "The languages",
+      "blurb": "HTML, CSS, Liquid, JavaScript, web components, A11y, and page speed, in the form a Shopify theme actually uses them."
+    },
     {
       "id": "foundations",
       "title": "Foundations",
@@ -65,8 +75,64 @@
   ],
   "series": [
     {
-      "id": "menus",
+      "id": "html",
       "level": 1,
+      "track": "languages",
+      "title": "HTML",
+      "blurb": "The document a theme owns, links and buttons, the forms Shopify expects, images, disclosures and dialogs.",
+      "tagline": "Six short parts on the markup a Shopify theme is responsible for."
+    },
+    {
+      "id": "css",
+      "level": 1,
+      "track": "languages",
+      "title": "CSS",
+      "blurb": "Where theme CSS lives, custom properties, the layouts sections repeat, logical properties, type, focus and the cascade.",
+      "tagline": "Six short parts on laying out a section so it survives the editor, apps and a right-to-left page."
+    },
+    {
+      "id": "liquid",
+      "level": 1,
+      "track": "languages",
+      "title": "Liquid",
+      "blurb": "Output and whitespace, assign and for, render scope, the global objects, the drops on each template, the daily filters, and the all_products cap.",
+      "tagline": "Seven short parts on the Liquid a theme file actually uses."
+    },
+    {
+      "id": "javascript",
+      "level": 1,
+      "track": "languages",
+      "title": "JavaScript",
+      "blurb": "What stays in Liquid, how a script loads, events that survive a re-render, fetch and its failures, and the theme editor events.",
+      "tagline": "Six short parts on the JavaScript a Shopify theme is actually allowed to own."
+    },
+    {
+      "id": "web-components",
+      "level": 1,
+      "track": "languages",
+      "title": "Web components",
+      "blurb": "A custom element in the light DOM, connect and disconnect, attributes and properties, Liquid inside the tag, and events between elements.",
+      "tagline": "Six short parts on the custom element that keeps a section alive after it is re-rendered."
+    },
+    {
+      "id": "accessibility",
+      "level": 1,
+      "track": "languages",
+      "title": "A11y",
+      "blurb": "The storefront the theme owns: landmarks, names, keyboard and dialogs, form errors, contrast, motion, and what gets announced.",
+      "tagline": "Seven short parts on the storefront bugs checkout will never fix for you."
+    },
+    {
+      "id": "performance",
+      "level": 1,
+      "track": "languages",
+      "title": "Page speed performance",
+      "blurb": "What to measure, faster Liquid, the main image, CSS and fonts, layout shift, and the apps that undo the work.",
+      "tagline": "Seven short parts on themes that load fast for real shoppers."
+    },
+    {
+      "id": "menus",
+      "level": 2,
       "track": "discovery",
       "title": "Menus and the header",
       "blurb": "Link lists, accessible dropdowns, a mega menu with images and promos, a sticky header and the mobile drawer.",
@@ -74,7 +140,7 @@
     },
     {
       "id": "content",
-      "level": 1,
+      "level": 2,
       "track": "product",
       "title": "Product content with metafields",
       "blurb": "Metafields vs. metaobjects, shared size charts, tabs from dynamic sources, ingredients and nutrition, and an FAQ page.",
@@ -82,7 +148,7 @@
     },
     {
       "id": "media",
-      "level": 1,
+      "level": 2,
       "track": "product",
       "title": "Product media",
       "blurb": "Images, video and 3D; image_url and image_tag; the gallery and variant images; zoom, rollover, hotspots and before/after.",
@@ -90,7 +156,7 @@
     },
     {
       "id": "search",
-      "level": 1,
+      "level": 2,
       "track": "discovery",
       "title": "Search, step by step",
       "blurb": "From the plain /search URL to predictive search, prefix matching, ranking and a real \"520 results\" bug.",
@@ -98,7 +164,7 @@
     },
     {
       "id": "cart",
-      "level": 2,
+      "level": 3,
       "track": "buying",
       "title": "The Cart API",
       "blurb": "Read, add, change and remove with the Ajax Cart API, then refresh the drawer in one request.",
@@ -106,7 +172,7 @@
     },
     {
       "id": "sections",
-      "level": 2,
+      "level": 3,
       "track": "foundations",
       "title": "The Section Rendering API",
       "blurb": "Ask Shopify for one section’s HTML. The engine under variant pickers, filters, predictive search and every modern cart drawer.",
@@ -114,7 +180,7 @@
     },
     {
       "id": "ajax",
-      "level": 2,
+      "level": 3,
       "track": "foundations",
       "title": "The rest of the Ajax API",
       "blurb": "product.js, the predictive search API, alternate templates, and the rules every request should follow.",
@@ -122,7 +188,7 @@
     },
     {
       "id": "variants",
-      "level": 3,
+      "level": 4,
       "track": "product",
       "title": "The variant switcher",
       "blurb": "Options, values and variants; options_with_values; switching with option_values; sold-out states; combined listings.",
@@ -130,7 +196,7 @@
     },
     {
       "id": "swatches",
-      "level": 3,
+      "level": 4,
       "track": "product",
       "title": "Color swatches",
       "blurb": "Native swatch data from category metafields, a swatch snippet, swatches in the picker, on product cards and in filters.",
@@ -138,7 +204,7 @@
     },
     {
       "id": "filters",
-      "level": 3,
+      "level": 4,
       "track": "discovery",
       "title": "Filtering and sorting",
       "blurb": "Filter URL parameters, the filter objects, a GET form, sort options, instant updates and mobile drawers.",
@@ -146,7 +212,7 @@
     },
     {
       "id": "pagination",
-      "level": 3,
+      "level": 4,
       "track": "discovery",
       "title": "Pagination, load more and infinite scroll",
       "blurb": "The paginate tag and its limits, numbered pages, load more, infinite scroll, the Back button and SEO.",
@@ -154,7 +220,7 @@
     },
     {
       "id": "stock",
-      "level": 3,
+      "level": 4,
       "track": "buying",
       "title": "Stock and pickup availability",
       "blurb": "What the theme knows about stock, honest stock messages, in-store pickup, and back-in-stock requests.",
@@ -162,7 +228,7 @@
     },
     {
       "id": "fulfillment",
-      "level": 3,
+      "level": 4,
       "track": "buying",
       "title": "Shipping, pickup and gift cards",
       "blurb": "What the theme can truthfully say about shipping, pickup and local delivery, plus gift card recipients and lines that don't ship.",
@@ -170,7 +236,7 @@
     },
     {
       "id": "upsells",
-      "level": 3,
+      "level": 4,
       "track": "buying",
       "title": "Upsells and recommendations",
       "blurb": "The Product Recommendations API, related vs. complementary, drawer upsells and one-click add.",
@@ -178,7 +244,7 @@
     },
     {
       "id": "quickbuy",
-      "level": 3,
+      "level": 4,
       "track": "buying",
       "title": "Quick buy and quick view",
       "blurb": "Quick add, sizes on the card, a quick view dialog that reuses the product snippets, and a sticky add-to-cart bar.",
@@ -186,7 +252,7 @@
     },
     {
       "id": "recent",
-      "level": 3,
+      "level": 4,
       "track": "marketing",
       "title": "Recently viewed",
       "blurb": "Remembering handles in the browser, rendering real product cards, where to show them, and consent.",
@@ -194,7 +260,7 @@
     },
     {
       "id": "badges",
-      "level": 3,
+      "level": 4,
       "track": "marketing",
       "title": "Badges, banners and countdowns",
       "blurb": "Badges from product data, announcement bars, considerate popups, honest countdowns, promo tiles and press.",
@@ -202,7 +268,7 @@
     },
     {
       "id": "reviews",
-      "level": 3,
+      "level": 4,
       "track": "product",
       "title": "Product reviews",
       "blurb": "Where a rating actually comes from, drawing the summary from metafields, and leaving the written reviews to the app.",
@@ -210,7 +276,7 @@
     },
     {
       "id": "forms",
-      "level": 3,
+      "level": 4,
       "track": "marketing",
       "title": "Forms and theme UI patterns",
       "blurb": "Contact and newsletter forms, an accessible slideshow, considerate animation, blogs and lookbooks.",
@@ -218,7 +284,7 @@
     },
     {
       "id": "accounts",
-      "level": 3,
+      "level": 4,
       "track": "marketing",
       "title": "Customer accounts",
       "blurb": "The shopify-account component, what Liquid still knows about a signed-in customer, and why new themes don't ship the old customers templates.",
@@ -226,7 +292,7 @@
     },
     {
       "id": "markets",
-      "level": 4,
+      "level": 5,
       "track": "marketing",
       "title": "Markets, languages and RTL",
       "blurb": "Markets from the theme’s side, the localization form, locale files and t, translated content, right-to-left layouts.",
@@ -234,7 +300,7 @@
     },
     {
       "id": "b2b",
-      "level": 4,
+      "level": 5,
       "track": "buying",
       "title": "B2B companies and catalogs",
       "blurb": "Companies, locations, the location picker, and why the catalog price is already on variant.price.",
@@ -242,7 +308,7 @@
     },
     {
       "id": "plans",
-      "level": 4,
+      "level": 5,
       "track": "buying",
       "title": "Selling plans",
       "blurb": "Subscriptions, pre-orders and try before you buy: the Liquid objects, the picker, prices and the cart line.",
@@ -250,7 +316,7 @@
     },
     {
       "id": "quantity",
-      "level": 4,
+      "level": 5,
       "track": "buying",
       "title": "Quantity rules and volume pricing",
       "blurb": "B2B minimums, maximums and steps; price breaks; rules in the cart; a quick order list.",
@@ -258,39 +324,23 @@
     },
     {
       "id": "blocks",
-      "level": 5,
+      "level": 6,
       "track": "foundations",
       "title": "Theme blocks",
       "blurb": "The blocks/ folder, nesting and presets, private and static blocks, closest.product, and LiquidDoc.",
       "tagline": "Six short parts on the block-based architecture of newer Shopify themes."
     },
     {
-      "id": "accessibility",
-      "level": 5,
-      "track": "quality",
-      "title": "Accessibility",
-      "blurb": "Names, focus, dialogs, reduced motion and live announcements for the parts of the storefront the theme owns.",
-      "tagline": "Four short parts on the storefront bugs checkout will never fix for you."
-    },
-    {
       "id": "security",
-      "level": 5,
+      "level": 6,
       "track": "quality",
       "title": "Theme security",
       "blurb": "Escaping for every context, values shoppers control, safe JavaScript, third-party scripts, checkout and secrets.",
       "tagline": "Five short parts on keeping a storefront from being turned against its shoppers."
     },
     {
-      "id": "performance",
-      "level": 5,
-      "track": "quality",
-      "title": "Performance and Core Web Vitals",
-      "blurb": "Measuring, faster Liquid, the main image, CSS, fonts and JavaScript, and auditing apps.",
-      "tagline": "Five short parts on themes that load fast for real shoppers."
-    },
-    {
       "id": "seo",
-      "level": 5,
+      "level": 6,
       "track": "quality",
       "title": "SEO",
       "blurb": "Titles, descriptions, canonical URLs, structured data, hreflang and the social image.",
@@ -298,7 +348,7 @@
     },
     {
       "id": "horizon",
-      "level": 5,
+      "level": 6,
       "track": "projects",
       "title": "Client themes from Figma, on Horizon",
       "blurb": "Horizon’s licence, project setup, auditing a Figma design, design tokens, custom sections, safe overrides, updates and handover.",

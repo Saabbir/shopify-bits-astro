@@ -1,7 +1,7 @@
 ---
 title: "CSS, fonts and JavaScript"
 part: 4
-eyebrow: "Part 4 of 5 · Front-end weight"
+eyebrow: "Part 4 of 7 · Front-end weight"
 heading: "CSS, fonts and JavaScript"
 lede: "After the first byte and the main image, the browser's time goes on stylesheets, fonts and scripts. Most of the fixes are about order: what loads first, and what can wait."
 description: "After the first byte and the main image, the browser's time goes on stylesheets, fonts and scripts. Most of the fixes are about order: what loads first, and what can wait."

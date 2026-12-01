@@ -1,7 +1,7 @@
 ---
 title: "Measuring the right things"
 part: 1
-eyebrow: "Part 1 of 5 · Measuring"
+eyebrow: "Part 1 of 7 · Measuring"
 heading: "Measuring the right things"
 lede: "\"The site feels slow\" isn't something you can fix. A number on a specific page, from a known tool, is. Start with what to measure and where."
 description: "\"The site feels slow\" isn't something you can fix. A number on a specific page, from a known tool, is. Start with what to measure and where."
@@ -21,7 +21,7 @@ description: "\"The site feels slow\" isn't something you can fix. A number on a
 <tr><td>Data</td><td>One test, one simulated device</td><td>Real visits from Chrome users who share performance data</td></tr>
 <tr><td>Good for</td><td>Finding causes; testing a change before it ships</td><td>Knowing whether real shoppers are having a good time</td></tr>
 </table></div>
-<p>Use both. Lighthouse explains <em>why</em>; the dashboard says whether it <em>matters</em> to real shoppers.</p>
+<p>Use both. Lighthouse explains <em>why</em>; the dashboard says whether it <em>matters</em> to real shoppers. Part 3 is the image that is usually the LCP. Part 5 is the jumps CLS is counting.</p>
 <h2>Shopify's own benchmark</h2>
 <p>To be accepted in the Theme Store, a theme needs an average Lighthouse performance score of at least 60 across the home, product and collection pages. Shopify runs this on a development store loaded with a standard product file, so results are comparable. You can run the same benchmark: Shopify publishes the test product CSV and a Lighthouse CI GitHub Action that tests every pull request.</p>
 <div class="note"><strong>Test the same way every time</strong>Same page, same device setting, a few runs, take the middle result. Lighthouse scores move from run to run; a 3-point change is often noise.</div>

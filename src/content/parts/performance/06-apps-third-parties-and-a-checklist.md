@@ -1,8 +1,8 @@
 ---
-title: "Apps, third parties and a checklist"
-part: 5
-eyebrow: "Part 5 of 5 · Everything else"
-heading: "Apps, third parties, and a checklist"
+title: "Apps and third parties"
+part: 6
+eyebrow: "Part 6 of 7 · Apps"
+heading: "Apps and third parties"
 lede: "On many real stores, the theme isn't the slowest thing on the page. Apps, pixels and widgets are. A good theme developer audits them too."
 description: "On many real stores, the theme isn't the slowest thing on the page. Apps, pixels and widgets are. A good theme developer audits them too."
 ---
@@ -25,24 +25,4 @@ description: "On many real stores, the theme isn't the slowest thing on the page
 
 <pre><code>&lt;link rel="preconnect" href="https://widgets.example-reviews.com" crossorigin&gt;</code></pre>
 
-<p>And load it as late as you can: on interaction, or when its section scrolls into view, the same way recommendations did.</p>
-<h2>Testing it properly</h2>
-<ol class="steps">
-<li>Lighthouse on home, a collection and a product page, three runs each, middle result.</li>
-<li>The LCP element is the image you expect, not lazy, with high priority.</li>
-<li>No layout shift as banners, fonts and images arrive.</li>
-<li>Theme Inspector: no single snippet dominates the render.</li>
-<li>Tap targets on phones are at least 48 by 48 pixels, as Shopify's guide suggests.</li>
-<li>After shipping, watch the Web Performance Dashboard for a few weeks: real shoppers are the final test.</li>
-</ol>
-<h2>Your checklist for next time</h2>
-<ul>
-<li><strong>Measure LCP, CLS and INP</strong>, in the lab and in the field.</li>
-<li><strong>Theme Store bar: average Lighthouse performance of 60+</strong> on home, product and collection.</li>
-<li><strong>Find slow Liquid with Theme Inspector</strong>; no nested loops; no variant overfetching.</li>
-<li><strong>One LCP image: eager, high priority, no fade, real <code>&lt;img&gt;</code>.</strong></li>
-<li><strong>Essentials above <code>content_for_header</code>;</strong> few stylesheets; tuned font fallbacks.</li>
-<li><strong>Defer scripts; import features on first use; yield in heavy handlers.</strong></li>
-<li><strong>Audit apps and pixels;</strong> remove anti-flicker and leftovers; no fake speed apps.</li>
-</ul>
-<p>That's the series. Next on the path: <a href="../../seo/titles-and-descriptions/">SEO</a>.</p>
+<p>And load it as late as you can: on interaction, or when its section scrolls into view, the same way recommendations did. Part 7 is the list you run before calling the page fast.</p>

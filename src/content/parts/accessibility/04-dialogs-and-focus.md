@@ -1,7 +1,7 @@
 ---
 title: "Dialogs and focus"
-part: 3
-eyebrow: "Part 3 of 4 · Focus"
+part: 4
+eyebrow: "Part 4 of 7 · Focus"
 heading: "Open, trap, and give focus back"
 lede: "A drawer that opens without moving focus might as well be invisible to a keyboard. A drawer that closes and drops focus at the top of the page is how people lose their place."
 description: "A drawer that opens without moving focus might as well be invisible to a keyboard. A drawer that closes and drops focus at the top of the page is how people lose their place."
@@ -20,4 +20,7 @@ dialog.addEventListener('close', () => opener.focus());</code></pre>
 <h2>The cart drawer is the stressful case</h2>
 <p>It updates while it's open, because the Section Rendering series swaps its HTML. The swap deletes the focused element. After you replace the markup, move focus to the drawer itself (give the drawer <code>tabindex="-1"</code>) or to the new close button. Leaving focus on <code>document.body</code> means the next Tab starts from the top of the page, behind the drawer.</p>
 <div class="note"><strong>Don't add role="menu" to a list of links</strong>The Menus series made this call for the header. A menu role expects arrow keys. A list of links expects Tab. Pick the one you actually implemented.</div>
-<p>Part 4 is motion and the announcements that should happen when the cart count changes and nobody can see it.</p>
+<h2>Tab order is document order</h2>
+<p>Tab follows the order of the elements in the HTML, not the order they appear after a flex or grid rearrangement. A product card that paints the button first and the title second, while the markup has the title first, is fine. A stylesheet that uses <code>order</code> to pull the cart icon to the end, while the button stays first in the header markup, makes the keyboard and the screen disagree. Change the markup.</p>
+<p><code>tabindex="-1"</code> on <code>main</code> is how the skip link moves focus there without adding <code>main</code> to the tab order. The HTML series put it there. <code>tabindex="0"</code> would make <code>main</code> a stop on every Tab through the page. A value greater than 0 jumps the queue, which is how a search field steals the first Tab from the skip link.</p>
+<p>Part 5 is what a form says when it fails. Part 6 is motion, contrast, and the announcement when the cart count changes and nobody can see it.</p>

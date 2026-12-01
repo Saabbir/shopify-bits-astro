@@ -15,7 +15,7 @@ description: "Figma's styles and variables should become theme settings the merc
 </ol>
 <p>Because schemes are applied as CSS custom properties on a class, custom CSS that uses those variables changes automatically when the merchant changes a scheme. Read Horizon's colour scheme snippet for the exact variable names in your version, rather than guessing.</p>
 <h2>Type</h2>
-<p>Map Figma's text styles onto Horizon's typography settings: body and heading fonts with <code>font_picker</code>, sizes and presets. If the brand uses a font that isn't in Shopify's font library, upload it to the theme's <code>assets/</code> as a self-hosted font, which the Performance series recommends anyway, and register it in your own stylesheet.</p>
+<p>Map Figma's text styles onto Horizon's typography settings: body and heading fonts with <code>font_picker</code>, sizes and presets. If the brand uses a font that isn't in Shopify's font library, upload it to the theme's <code>assets/</code> as a self-hosted font, which Page speed performance recommends anyway, and register it in your own stylesheet.</p>
 <h2>Your own stylesheet, with one hook</h2>
 <p>Never edit Horizon's CSS files. Put everything in your own file, loaded from one snippet, connected to the layout by one line:</p>
 <p class="file">layout/theme.liquid (the only edit)</p>
@@ -47,4 +47,4 @@ description: "Figma's styles and variables should become theme settings the merc
 <li><strong>Use Horizon's variables</strong> for colours and fonts, so merchant changes flow through.</li>
 <li><strong>Scope every override</strong> to your own classes. A bare <code>.button { … }</code> in your file changes every button in Horizon, and breaks silently when Horizon renames something.</li>
 </ul>
-<div class="note"><strong>Mind the order</strong>The Performance series recommends base stylesheets above <code>content_for_header</code>. For a small custom stylesheet that overrides Horizon, loading it just after is a reasonable trade, since it must come after Horizon's CSS. Keep it small, and move heavy section CSS into the sections themselves.</div>
+<div class="note"><strong>Mind the order</strong>Page speed performance recommends base stylesheets above <code>content_for_header</code>. For a small custom stylesheet that overrides Horizon, loading it just after is a reasonable trade, since it must come after Horizon's CSS. Keep it small, and move heavy section CSS into the sections themselves.</div>

@@ -42,4 +42,4 @@ description: "The theme can't touch checkout any more, which is why attackers go
 <li><strong>Checkout links go to Shopify</strong>; audit for injected scripts and unknown domains.</li>
 <li><strong>No secrets in themes.</strong></li>
 </ul>
-<p>That's the series. Next on the path: <a href="../../performance/measuring-the-right-things/">Performance and Core Web Vitals</a>.</p>
+<p>That's the series. Next on the path: <a href="../../seo/titles-and-descriptions/">SEO</a>.</p>

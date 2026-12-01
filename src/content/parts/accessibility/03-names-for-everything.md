@@ -1,7 +1,7 @@
 ---
 title: "Names for everything"
-part: 2
-eyebrow: "Part 2 of 4 · Names"
+part: 3
+eyebrow: "Part 3 of 7 · Names"
 heading: "Every control needs a name that survives CSS"
 lede: "A magnifying-glass icon is not a name. A placeholder is not a label. Screen readers, and anyone who can't see the icon, get the accessible name and nothing else."
 description: "A magnifying-glass icon is not a name. A placeholder is not a label. Screen readers, and anyone who can't see the icon, get the accessible name and nothing else."

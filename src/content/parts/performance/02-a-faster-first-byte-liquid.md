@@ -1,7 +1,7 @@
 ---
 title: "A faster first byte: Liquid"
 part: 2
-eyebrow: "Part 2 of 5 · Server time"
+eyebrow: "Part 2 of 7 · Server time"
 heading: "A faster first byte: Liquid"
 lede: "Before the browser can do anything, Shopify has to render your Liquid. Shopify's guide is clear that Liquid rendering drives time to first byte, and every later metric waits for it."
 description: "Before the browser can do anything, Shopify has to render your Liquid. Shopify's guide is clear that Liquid rendering drives time to first byte, and every later metric waits for it."

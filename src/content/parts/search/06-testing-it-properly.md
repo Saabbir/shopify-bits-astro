@@ -44,4 +44,4 @@ description: "A fix isn't done until you've watched it work on a real store. Her
 <li><strong>Check git history.</strong> If the theme hasn't changed, the cause is outside it: Shopify, an app, or the product data.</li>
 <li><strong>Prefer documented options to special characters.</strong> They're far less likely to change underneath you.</li>
 </ul>
-<p>That's the series. You now know the whole path: the search URL, the dropdown, partial words, ranking, the bug and how to prove a fix. That completes level 1. Next on the path, level 2: <a href="../../cart/what-a-cart-really-is/">The Cart API</a>.</p>
+<p>That's the series. You now know the whole path: the search URL, the dropdown, partial words, ranking, the bug and how to prove a fix. That completes level 2. Next on the path, level 3: <a href="../../cart/what-a-cart-really-is/">The Cart API</a>.</p>

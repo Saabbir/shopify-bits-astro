@@ -1,7 +1,7 @@
 ---
 title: "The main image"
 part: 3
-eyebrow: "Part 3 of 5 · LCP"
+eyebrow: "Part 3 of 7 · LCP"
 heading: "The main image"
 lede: "On most Shopify pages, the Largest Contentful Paint is a picture: the hero banner, the product photo. Getting that one image right moves LCP more than anything else."
 description: "On most Shopify pages, the Largest Contentful Paint is a picture: the hero banner, the product photo. Getting that one image right moves LCP more than anything else."

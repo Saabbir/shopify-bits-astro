@@ -13,7 +13,7 @@ const levelOf = (n: number) => levels.find((l) => l.n === n)!;
 let n = 0;
 const legacyUrls = Object.fromEntries(Object.entries(legacy).map(([k, v]) => [k, url(v as string)]));
 ---
-<Base title="Shopify Bits" description="Short, step-by-step series on how Shopify themes really work, from Liquid fundamentals to building client themes on Horizon." type="website">
+<Base title="Shopify Bits" description="Short, step-by-step series on how Shopify themes really work, from the page a theme owns to a client build on Horizon." type="website">
   <Sidebar slot="sidebar" />
   <article class="view">
     <p class="eyebrow">Shopify Bits · The library</p>
@@ -22,7 +22,7 @@ const legacyUrls = Object.fromEntries(Object.entries(legacy).map(([k, v]) => [k,
     <p class="resume" id="resume" hidden></p>
 
     <h2>The learning path</h2>
-    <p>The series run from fundamentals to advanced, and Next at the end of each one takes you to the next. New to Shopify themes? Start at level 1. Already comfortable with Liquid? Jump to level 2, which almost every later series builds on.</p>
+    <p>The series run in order, and Next at the end of each one takes you to the next. New to Shopify themes? Start at level 1. The storefront series start at level 2, and the APIs they are built on are level 3.</p>
     <div class="path">
       {levels.map((l) => (
         <div class="lvl">
@@ -72,6 +72,20 @@ const legacyUrls = Object.fromEntries(Object.entries(legacy).map(([k, v]) => [k,
     </ul>
     <div class="note"><strong>A growing shelf</strong>{series.length} series, {total} parts, in {levels.length} levels. Search every part from the box in the sidebar, and your browser remembers which parts you've read.</div>
   </article>
+
+  <script>
+    const path = document.querySelector('.path');
+    const fitCards = () => {
+      const cards = [...path.querySelectorAll('.lvl')];
+      for (const card of cards) card.style.minHeight = '';
+      const columns = getComputedStyle(path).gridTemplateColumns.split(' ').filter(Boolean).length;
+      if (columns < 2) return;
+      const height = Math.max(...cards.map((card) => card.offsetHeight));
+      for (const card of cards) card.style.minHeight = `${height}px`;
+    };
+    fitCards();
+    window.addEventListener('resize', fitCards);
+  </script>
 
   <!-- Links from the old single-page version (#cart-3) go to the matching page -->
   <script is:inline define:vars={{ legacyUrls }}>
