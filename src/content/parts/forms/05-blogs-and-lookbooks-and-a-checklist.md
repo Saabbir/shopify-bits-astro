@@ -65,4 +65,4 @@ description: "This series ends with content: the store's journal, and the lookbo
 <li><strong>Blogs paginate and filter by tag</strong> with Shopify's own URLs.</li>
 <li><strong>Lookbooks reuse</strong> hotspots, product lists and quick buy.</li>
 </ul>
-<p>That's the series. Next on the path: <a href="../../accounts/accounts-live-outside-the-theme/">Customer accounts</a>.</p>
+<p>That's the series. Next on the path: <a href="../../blog/three-templates/">Blog, article, and pages</a>.</p>

@@ -26,4 +26,4 @@ description: "The image that shows when a product is pasted into a chat comes fr
 <li><strong><code>hreflang</code> comes from <code>content_for_header</code></strong> on a Markets store. Add a set only after turning the automatic one off.</li>
 <li><strong>Social image: yours, or Shopify's, not both fighting.</strong> Check a product and a page with no featured image.</li>
 </ul>
-<p>That's the series. Next on the path: <a href="../../horizon/why-start-from-horizon-and-the-rules/">Client themes from Figma, on Horizon</a>.</p>
+<p>That's the series. Next on the path: <a href="../../theme-check/what-theme-check-is/">Theme Check</a>.</p>

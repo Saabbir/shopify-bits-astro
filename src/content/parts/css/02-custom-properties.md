@@ -7,7 +7,7 @@ lede: "A section should not repeat a hex code every time a merchant picks a colo
 description: "Print a color setting once as a custom property on the section, using the color's rgb channel list, and reference it from the section's rules."
 ---
 <h2>Print the setting once</h2>
-<p>A color setting returns a color drop. <code>.rgb</code> is the channel list, <code>32, 32, 32</code>, which is what <code>rgb()</code> wants. Stored that way, the same token can take an alpha later without a second setting.</p>
+<p>A color setting returns a color drop. <code>.rgb</code> is the channel list, <code>32 32 32</code>, which is what <code>rgb()</code> wants. Stored that way, the same token can take an alpha later: <code>rgb(var(--color-foreground) / 0.7)</code>.</p>
 <p class="file">sections/image-with-text.liquid</p>
 
 <pre><code>{% style %}
@@ -49,7 +49,7 @@ description: "Print a color setting once as a custom property on the section, us
   gap: var(--gap, 16px);
 }</code></pre>
 
-<p>The fallback after the comma applies when this section never set the token, which is what a section looks like before the merchant opens it. Color schemes, as a whole set of tokens shared across sections, are a later series. A single section only needs the properties it actually reads.</p>
+<p>The fallback after the comma applies when this section never set the token, which is what a section looks like before the merchant opens it. <a href="../../color-schemes/a-scheme-travels-together/">Color schemes</a> share a whole set of these tokens across sections. A single section only needs the properties it actually reads.</p>
 <h2>Try it yourself</h2>
 <ol class="steps">
 <li>Add a <code>color</code> setting and print it as <code>--color-foreground</code> using <code>.rgb</code>. Change it in the editor. The section should update without a reload of the CSS file.</li>

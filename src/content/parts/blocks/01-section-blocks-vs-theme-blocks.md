@@ -14,7 +14,7 @@ description: "For years, blocks lived inside sections: a slideshow's slides, a p
 <tr><td>Can contain blocks</td><td>No</td><td>Yes: theme blocks nest</td></tr>
 <tr><td>Rendered with</td><td>A <code>for block in section.blocks</code> loop and a <code>case</code></td><td><code>{% content_for 'blocks' %}</code></td></tr>
 </table></div>
-<p>Most series on this site used section blocks (collapsible tabs, menu promos, hotspots), because that's what most existing themes have. Shopify's newer reference theme, Horizon, is built almost entirely from theme blocks, and new themes increasingly follow it.</p>
+<p>The Sections and settings series is the left column: a block defined in that section's schema, printed with a loop. This series is the right column. Horizon, Shopify's reference theme, is built almost entirely this way.</p>
 <h2>Why it matters</h2>
 <p>With section blocks, a "Text" block written for the image banner can't be reused in the featured collection; each section copies its own. With theme blocks, there's one <code>blocks/text.liquid</code>, and every section that accepts theme blocks can use it. Fix it once, and it's fixed everywhere.</p>
 <p>Nesting changes what merchants can build: a "Group" block containing a heading, a text block and two buttons, arranged in the theme editor without a developer.</p>

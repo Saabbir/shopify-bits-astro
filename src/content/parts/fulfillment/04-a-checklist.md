@@ -18,4 +18,4 @@ description: "Pickup was already in the Stock series. This list is the rest: wha
 <li><strong>No dynamic checkout button</strong> on a gift card that collects a recipient.</li>
 <li><strong>Show <code>form.errors</code></strong> on the product page.</li>
 </ul>
-<p>That's the series. Next on the path: <a href="../../upsells/where-recommendations-come-from/">Upsells and recommendations</a>.</p>
+<p>That's the series. Next on the path: <a href="../../discounts/two-places-a-discount-shows/">Discounts and the shipping bar</a>.</p>

@@ -78,4 +78,4 @@ description: "Two crowd-pleasers from section libraries. Both are mostly about b
 <li><strong>Hover images: decorative, lazy, hidden on touch.</strong></li>
 <li><strong>Hotspots are buttons; sliders are range inputs.</strong></li>
 </ul>
-<p>That's the series. Next on the path: <a href="../../search/what-happens-when-you-search/">Search, step by step</a>.</p>
+<p>That's the series. Next on the path: <a href="../../product-form/the-form-that-adds/">The product form</a>.</p>

@@ -56,4 +56,4 @@ description: "A theme with forty blocks and sixty snippets needs to explain itse
 <li><strong>Blocks don't take variables</strong>: use <code>closest</code>, and pass it down at every level.</li>
 <li><strong>Document snippets and blocks with <code>{% doc %}</code>.</strong></li>
 </ul>
-<p>That's the series. Next on the path: <a href="../../security/liquid-doesnt-escape-for-you/">Theme security</a>.</p>
+<p>That's the series. Next on the path: <a href="../../color-schemes/a-scheme-travels-together/">Color schemes</a>.</p>

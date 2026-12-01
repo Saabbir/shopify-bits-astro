@@ -25,4 +25,4 @@ description: "Measure LCP, CLS, and INP in the lab and in the field. One eager h
 <li><strong>Essentials sit above <code>content_for_header</code>.</strong> Few stylesheets. Scripts use <code>defer</code>. Features import on first use. Heavy handlers yield so the click can paint.</li>
 <li><strong>Audit apps and pixels.</strong> Remove anti-flicker snippets and leftovers. A higher score from a tool that hides the page is not a faster store.</li>
 </ul>
-<p>That's the series. That completes level 1. Next on the path, level 2: <a href="../../menus/menus-are-link-lists/">Menus and the header</a>.</p>
+<p>That's the series. That completes level 1. Next on the path, level 2: <a href="../../templates/one-url-three-files/">Layout and JSON templates</a>.</p>

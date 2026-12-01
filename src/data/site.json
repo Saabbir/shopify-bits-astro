@@ -8,7 +8,7 @@
     {
       "n": 2,
       "title": "Fundamentals",
-      "blurb": "Navigation, product content and media, then the search bug that needs JavaScript."
+      "blurb": "How a URL becomes a page, the section a merchant edits, the product card, theme blocks, and color schemes, then navigation, product content, media, the product form, the collection page, and search."
     },
     {
       "n": 3,
@@ -18,7 +18,7 @@
     {
       "n": 4,
       "title": "Building store features",
-      "blurb": "Product page, collection page, cart, reviews and accounts, built on those APIs."
+      "blurb": "Sliders and the homepage sections, then the product page, collection filters, cart, reviews, a blog, and accounts."
     },
     {
       "n": 5,
@@ -28,7 +28,7 @@
     {
       "n": 6,
       "title": "Architecture and practice",
-      "blurb": "Theme blocks, security, SEO, and a client build on Horizon."
+      "blurb": "Security, SEO, Theme Check, and a client build on Horizon."
     }
   ],
   "tracks": [
@@ -40,32 +40,32 @@
     {
       "id": "foundations",
       "title": "Foundations",
-      "blurb": "Section rendering, the Ajax API, and the block architecture of newer themes."
+      "blurb": "The layout, JSON templates, section files, the product card, theme blocks, and color schemes, then section rendering, the Ajax API, and the sections a homepage is made of."
     },
     {
       "id": "discovery",
       "title": "Collections and discovery",
-      "blurb": "Navigation, search, filters, and pages of results."
+      "blurb": "Navigation, the collection page, search, filters, and pages of results."
     },
     {
       "id": "product",
       "title": "Product page",
-      "blurb": "Product content, media, variants, swatches and reviews."
+      "blurb": "Product content, the buy form, media, variants, swatches and reviews."
     },
     {
       "id": "buying",
       "title": "Cart and buying",
-      "blurb": "The cart, fulfillment, and how a business customer buys."
+      "blurb": "The cart, discounts, fulfillment, and how a business customer buys."
     },
     {
       "id": "marketing",
       "title": "Marketing and international",
-      "blurb": "Promotions, personal touches and selling in other languages."
+      "blurb": "Promotions, the blog, personal touches and selling in other languages."
     },
     {
       "id": "quality",
       "title": "Quality and craft",
-      "blurb": "Keeping themes accessible, safe, fast and findable."
+      "blurb": "Keeping themes accessible, safe, fast, findable, and clean under Theme Check."
     },
     {
       "id": "projects",
@@ -131,6 +131,46 @@
       "tagline": "Seven short parts on themes that load fast for real shoppers."
     },
     {
+      "id": "templates",
+      "level": 2,
+      "track": "foundations",
+      "title": "Layout and JSON templates",
+      "blurb": "Which file renders a URL, the JSON template, alternate templates, and the header and footer groups.",
+      "tagline": "Five short parts on how a request becomes a page."
+    },
+    {
+      "id": "section-schema",
+      "level": 2,
+      "track": "foundations",
+      "title": "Sections and settings",
+      "blurb": "The section file, the settings merchants change, the blocks inside it, and the preset that puts it in the theme editor.",
+      "tagline": "Five short parts on the file a JSON template is pointing at."
+    },
+    {
+      "id": "snippets",
+      "level": 2,
+      "track": "foundations",
+      "title": "Snippets and the product card",
+      "blurb": "How render passes scope, and the one card that collection, search, and recommendations all print.",
+      "tagline": "Five short parts on the snippet the rest of the theme already calls."
+    },
+    {
+      "id": "blocks",
+      "level": 2,
+      "track": "foundations",
+      "title": "Theme blocks",
+      "blurb": "The blocks/ folder, nesting and presets, private and static blocks, closest.product, and LiquidDoc.",
+      "tagline": "Six short parts on the block-based architecture of newer Shopify themes."
+    },
+    {
+      "id": "color-schemes",
+      "level": 2,
+      "track": "foundations",
+      "title": "Color schemes",
+      "blurb": "The group of colors a merchant edits once, the picker on each section, and the CSS variables those colors become.",
+      "tagline": "Five short parts on a background, a text color, and a button that travel together."
+    },
+    {
       "id": "menus",
       "level": 2,
       "track": "discovery",
@@ -155,6 +195,22 @@
       "tagline": "Six short parts on galleries that look sharp and load fast."
     },
     {
+      "id": "product-form",
+      "level": 2,
+      "track": "product",
+      "title": "The product form",
+      "blurb": "The variant id, the quantity, line item properties, and one payment button, on the form that still posts with JavaScript off.",
+      "tagline": "Five short parts on the form that still adds the right variant with JavaScript off."
+    },
+    {
+      "id": "collection-page",
+      "level": 2,
+      "track": "discovery",
+      "title": "The collection page",
+      "blurb": "The collection template, the shared product card, an empty collection, and sort.",
+      "tagline": "Five short parts on the page a collection URL renders."
+    },
+    {
       "id": "search",
       "level": 2,
       "track": "discovery",
@@ -175,8 +231,8 @@
       "level": 3,
       "track": "foundations",
       "title": "The Section Rendering API",
-      "blurb": "Ask Shopify for one section’s HTML. The engine under variant pickers, filters, predictive search and every modern cart drawer.",
-      "tagline": "Six short parts on asking Shopify for one section’s HTML, and putting it to work."
+      "blurb": "Ask Shopify for one section\u2019s HTML. The engine under variant pickers, filters, predictive search and every modern cart drawer.",
+      "tagline": "Six short parts on asking Shopify for one section\u2019s HTML, and putting it to work."
     },
     {
       "id": "ajax",
@@ -184,7 +240,119 @@
       "track": "foundations",
       "title": "The rest of the Ajax API",
       "blurb": "product.js, the predictive search API, alternate templates, and the rules every request should follow.",
-      "tagline": "Five short parts on the JSON endpoints that aren’t the cart, and the rules that apply to all of them."
+      "tagline": "Five short parts on the JSON endpoints that aren\u2019t the cart, and the rules that apply to all of them."
+    },
+    {
+      "id": "sliders",
+      "level": 4,
+      "track": "foundations",
+      "title": "Sliders and carousels",
+      "blurb": "Scroll-snap, one library in assets, a custom element that creates and destroys Swiper, and the storefront jobs that element covers.",
+      "tagline": "Eight short parts on movement that survives the theme editor."
+    },
+    {
+      "id": "image-with-text",
+      "level": 4,
+      "track": "foundations",
+      "title": "Image with text",
+      "blurb": "One image, a heading, and a link, with an empty state and a position the merchant can flip.",
+      "tagline": "Five short parts on the band almost every homepage starts with."
+    },
+    {
+      "id": "featured-collection",
+      "level": 4,
+      "track": "foundations",
+      "title": "Featured collection",
+      "blurb": "A heading and a short grid of the shared product card, from one collection the merchant chooses.",
+      "tagline": "Five short parts on a row of products that does not paginate."
+    },
+    {
+      "id": "collection-list",
+      "level": 4,
+      "track": "foundations",
+      "title": "Collection list",
+      "blurb": "Several collections, each with its image and title, linking to the collection page.",
+      "tagline": "Five short parts on a row of collections rather than a row of products."
+    },
+    {
+      "id": "featured-product",
+      "level": 4,
+      "track": "foundations",
+      "title": "Featured product",
+      "blurb": "One product, its image and price, and the product form, including a missing product and a sold-out one.",
+      "tagline": "Five short parts on featuring a single product away from the product page."
+    },
+    {
+      "id": "quick-buy-build",
+      "level": 4,
+      "track": "foundations",
+      "title": "Quick buy, built",
+      "blurb": "The card button, the dialog, and the product form inside it, assembled so a re-rendered card still opens.",
+      "tagline": "Five short parts on the files the quick buy behavior needs."
+    },
+    {
+      "id": "hero",
+      "level": 4,
+      "track": "foundations",
+      "title": "Hero",
+      "blurb": "One image, one heading, and a link. Eager only when the section is first on the page.",
+      "tagline": "Five short parts on the first band of a page."
+    },
+    {
+      "id": "slideshow",
+      "level": 4,
+      "track": "foundations",
+      "title": "Slideshow",
+      "blurb": "Slides as blocks, moved with scroll-snap. Fade, loop, and autoplay stay with the slider element.",
+      "tagline": "Five short parts on a row of slides the merchant reorders."
+    },
+    {
+      "id": "multicolumn",
+      "level": 4,
+      "track": "foundations",
+      "title": "Multicolumn",
+      "blurb": "The multicolumn file from Sections and settings, finished with an image, a link, and a column count.",
+      "tagline": "Five short parts that finish sections/multicolumn.liquid."
+    },
+    {
+      "id": "announcement",
+      "level": 4,
+      "track": "foundations",
+      "title": "Announcement bar and newsletter",
+      "blurb": "One line in the header group, a close button, and the newsletter form when the merchant wants an address.",
+      "tagline": "Five short parts on the bar at the top of the header."
+    },
+    {
+      "id": "footer",
+      "level": 4,
+      "track": "foundations",
+      "title": "Footer",
+      "blurb": "Menus, payment icons, a copyright line, and a place for the market selector.",
+      "tagline": "Five short parts on the bottom of every page."
+    },
+    {
+      "id": "video",
+      "level": 4,
+      "track": "foundations",
+      "title": "Video",
+      "blurb": "A hosted video, a poster from its preview image, and a play button. Autoplay only when the merchant asked and motion is welcome.",
+      "tagline": "Five short parts on a video that waits for the shopper."
+    },
+    {
+      "id": "trust",
+      "level": 4,
+      "track": "foundations",
+      "title": "Trust",
+      "blurb": "Questions with details and summary, testimonials, and a logo row.",
+      "tagline": "Five short parts on the questions, quotes, and marks a shopper looks for."
+    },
+    {
+      "id": "main-templates",
+      "level": 4,
+      "track": "foundations",
+      "title": "Main product and main collection",
+      "blurb": "The product section that owns the h1 and the form, and the collection section the collection page already built.",
+      "tagline": "Five short parts on the two templates every other feature plugs into."
     },
     {
       "id": "variants",
@@ -235,12 +403,20 @@
       "tagline": "Four short parts on getting an order to someone, without inventing a delivery promise."
     },
     {
+      "id": "discounts",
+      "level": 4,
+      "track": "buying",
+      "title": "Discounts and the shipping bar",
+      "blurb": "Cart-level discounts, line discounts, and a free-shipping threshold in the same unit as the cart.",
+      "tagline": "Four short parts on showing a discount once, and a bar that uses the cart's own unit."
+    },
+    {
       "id": "upsells",
       "level": 4,
       "track": "buying",
       "title": "Upsells and recommendations",
       "blurb": "The Product Recommendations API, related vs. complementary, drawer upsells and one-click add.",
-      "tagline": "Six short parts, from Shopify’s own recommendations to a one-click add in the cart drawer."
+      "tagline": "Six short parts, from Shopify\u2019s own recommendations to a one-click add in the cart drawer."
     },
     {
       "id": "quickbuy",
@@ -283,6 +459,22 @@
       "tagline": "Five short parts on the small pieces every theme needs."
     },
     {
+      "id": "blog",
+      "level": 4,
+      "track": "marketing",
+      "title": "Blog, article, and pages",
+      "blurb": "The blog index, one article, comments, and a page whose body is the merchant's HTML.",
+      "tagline": "Five short parts on the three templates that are not a product or a collection."
+    },
+    {
+      "id": "apps",
+      "level": 4,
+      "track": "marketing",
+      "title": "Where apps are allowed to render",
+      "blurb": "App blocks, app sections, and app embeds, and the theme tags you leave alone so they can.",
+      "tagline": "Four short parts on the doors a theme leaves open for an app."
+    },
+    {
       "id": "accounts",
       "level": 4,
       "track": "marketing",
@@ -295,7 +487,7 @@
       "level": 5,
       "track": "marketing",
       "title": "Markets, languages and RTL",
-      "blurb": "Markets from the theme’s side, the localization form, locale files and t, translated content, right-to-left layouts.",
+      "blurb": "Markets from the theme\u2019s side, the localization form, locale files and t, translated content, right-to-left layouts.",
       "tagline": "Six short parts on selling in other countries, currencies and languages."
     },
     {
@@ -323,14 +515,6 @@
       "tagline": "Four short parts on selling in sixes, dozens and pallets."
     },
     {
-      "id": "blocks",
-      "level": 6,
-      "track": "foundations",
-      "title": "Theme blocks",
-      "blurb": "The blocks/ folder, nesting and presets, private and static blocks, closest.product, and LiquidDoc.",
-      "tagline": "Six short parts on the block-based architecture of newer Shopify themes."
-    },
-    {
       "id": "security",
       "level": 6,
       "track": "quality",
@@ -347,12 +531,20 @@
       "tagline": "Five short parts on the head of the page, and the tags Shopify already computes."
     },
     {
+      "id": "theme-check",
+      "level": 6,
+      "track": "quality",
+      "title": "Theme Check",
+      "blurb": "The Shopify CLI report, the checks these lessons already named, and a disable that covers one line.",
+      "tagline": "Four short parts on reading shopify theme check before you hand a theme over."
+    },
+    {
       "id": "horizon",
       "level": 6,
       "track": "projects",
       "title": "Client themes from Figma, on Horizon",
-      "blurb": "Horizon’s licence, project setup, auditing a Figma design, design tokens, custom sections, safe overrides, updates and handover.",
-      "tagline": "Seven short parts on building a merchant’s custom theme on Horizon without losing its updates."
+      "blurb": "Horizon\u2019s licence, project setup, auditing a Figma design, design tokens, custom sections, safe overrides, updates and handover.",
+      "tagline": "Seven short parts on building a merchant\u2019s custom theme on Horizon without losing its updates."
     }
   ]
 }
