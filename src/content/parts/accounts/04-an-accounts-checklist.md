@@ -15,4 +15,4 @@ description: "New themes don't include the customers folder. They include one co
 <li><strong>Greet with <code>customer.first_name</code></strong>, escaped, and send wholesale shoppers to <code>routes.account_login_url</code>.</li>
 <li><strong>Order history and addresses stay on the account pages</strong> the sheet links to.</li>
 </ul>
-<p>That's the series. That completes level 4. Next on the path, level 5: <a href="../../markets/markets-from-the-themes-side/">Markets, languages and RTL</a>.</p>
+<p>That's the series. That completes level 8. Next on the path, level 9: <a href="../../markets/markets-from-the-themes-side/">Markets, languages and RTL</a>.</p>

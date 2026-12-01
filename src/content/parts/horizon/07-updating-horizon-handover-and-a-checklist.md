@@ -47,4 +47,4 @@ git commit -am "Sync merchant content before Horizon update"</code></pre>
 <li><strong>Pull merchant content before deploying</strong>; never overwrite their JSON.</li>
 <li><strong>Update Horizon regularly</strong>, on staging, with a rollback theme ready.</li>
 </ul>
-<p>That's the series. It ties the rest of the shelf together: every series before this one explains a piece of what Horizon gives you for free.</p>
+<p>That's the series. It ties the rest of the shelf together: every series before this one explains a piece of what Horizon gives you for free. That completes the theme path. Next on the path, level 11: <a href="../../graphql/a-query-asks-for-a-shape/">GraphQL</a>.</p>

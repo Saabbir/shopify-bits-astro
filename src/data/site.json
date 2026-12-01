@@ -17,18 +17,53 @@
     },
     {
       "n": 4,
-      "title": "Building store features",
-      "blurb": "Sliders and the homepage sections, then the product page, collection filters, cart, reviews, a blog, and accounts."
+      "title": "Homepage sections",
+      "blurb": "Sliders, then image with text, product rows, a hero, and a slideshow."
     },
     {
       "n": 5,
+      "title": "The rest of the page",
+      "blurb": "Columns, the announcement bar, the footer, video, trust, and the main product and collection sections."
+    },
+    {
+      "n": 6,
+      "title": "Product and collection",
+      "blurb": "The variant picker and swatches, then filters and the pages of results after the first."
+    },
+    {
+      "n": 7,
+      "title": "Stock and offers",
+      "blurb": "Stock, shipping, discounts, recommendations, and buying from the collection page."
+    },
+    {
+      "n": 8,
+      "title": "Promotions and accounts",
+      "blurb": "Recently viewed, badges, reviews, forms, the blog, where an app may render, and customer accounts."
+    },
+    {
+      "n": 9,
       "title": "Advanced commerce",
       "blurb": "Selling in other countries, then B2B companies, subscriptions and quantity rules."
     },
     {
-      "n": 6,
+      "n": 10,
       "title": "Architecture and practice",
       "blurb": "Security, SEO, Theme Check, and a client build on Horizon."
+    },
+    {
+      "n": 11,
+      "title": "Beyond the theme",
+      "blurb": "GraphQL in the admin's GraphiQL app, then the Storefront API from one page with a public token."
+    },
+    {
+      "n": 12,
+      "title": "An app",
+      "blurb": "A React Router app on the same development store: install it, read the shop name, add a tag, and log a product event."
+    },
+    {
+      "n": 13,
+      "title": "Extensions",
+      "blurb": "A theme app extension, a checkout block, and a discount function, all generated onto the app you just built."
     }
   ],
   "tracks": [
@@ -71,6 +106,11 @@
       "id": "projects",
       "title": "Client projects",
       "blurb": "Building and maintaining themes for real merchants."
+    },
+    {
+      "id": "platform",
+      "title": "Beyond the theme",
+      "blurb": "Queries against a development store, then a public storefront token, an app, and the extensions that app owns."
     }
   ],
   "series": [
@@ -231,8 +271,8 @@
       "level": 3,
       "track": "foundations",
       "title": "The Section Rendering API",
-      "blurb": "Ask Shopify for one section\u2019s HTML. The engine under variant pickers, filters, predictive search and every modern cart drawer.",
-      "tagline": "Six short parts on asking Shopify for one section\u2019s HTML, and putting it to work."
+      "blurb": "Ask Shopify for one section’s HTML. The engine under variant pickers, filters, predictive search and every modern cart drawer.",
+      "tagline": "Six short parts on asking Shopify for one section’s HTML, and putting it to work."
     },
     {
       "id": "ajax",
@@ -240,7 +280,7 @@
       "track": "foundations",
       "title": "The rest of the Ajax API",
       "blurb": "product.js, the predictive search API, alternate templates, and the rules every request should follow.",
-      "tagline": "Five short parts on the JSON endpoints that aren\u2019t the cart, and the rules that apply to all of them."
+      "tagline": "Five short parts on the JSON endpoints that aren’t the cart, and the rules that apply to all of them."
     },
     {
       "id": "sliders",
@@ -308,7 +348,7 @@
     },
     {
       "id": "multicolumn",
-      "level": 4,
+      "level": 5,
       "track": "foundations",
       "title": "Multicolumn",
       "blurb": "The multicolumn file from Sections and settings, finished with an image, a link, and a column count.",
@@ -316,7 +356,7 @@
     },
     {
       "id": "announcement",
-      "level": 4,
+      "level": 5,
       "track": "foundations",
       "title": "Announcement bar and newsletter",
       "blurb": "One line in the header group, a close button, and the newsletter form when the merchant wants an address.",
@@ -324,7 +364,7 @@
     },
     {
       "id": "footer",
-      "level": 4,
+      "level": 5,
       "track": "foundations",
       "title": "Footer",
       "blurb": "Menus, payment icons, a copyright line, and a place for the market selector.",
@@ -332,7 +372,7 @@
     },
     {
       "id": "video",
-      "level": 4,
+      "level": 5,
       "track": "foundations",
       "title": "Video",
       "blurb": "A hosted video, a poster from its preview image, and a play button. Autoplay only when the merchant asked and motion is welcome.",
@@ -340,7 +380,7 @@
     },
     {
       "id": "trust",
-      "level": 4,
+      "level": 5,
       "track": "foundations",
       "title": "Trust",
       "blurb": "Questions with details and summary, testimonials, and a logo row.",
@@ -348,7 +388,7 @@
     },
     {
       "id": "main-templates",
-      "level": 4,
+      "level": 5,
       "track": "foundations",
       "title": "Main product and main collection",
       "blurb": "The product section that owns the h1 and the form, and the collection section the collection page already built.",
@@ -356,7 +396,7 @@
     },
     {
       "id": "variants",
-      "level": 4,
+      "level": 6,
       "track": "product",
       "title": "The variant switcher",
       "blurb": "Options, values and variants; options_with_values; switching with option_values; sold-out states; combined listings.",
@@ -364,7 +404,7 @@
     },
     {
       "id": "swatches",
-      "level": 4,
+      "level": 6,
       "track": "product",
       "title": "Color swatches",
       "blurb": "Native swatch data from category metafields, a swatch snippet, swatches in the picker, on product cards and in filters.",
@@ -372,7 +412,7 @@
     },
     {
       "id": "filters",
-      "level": 4,
+      "level": 6,
       "track": "discovery",
       "title": "Filtering and sorting",
       "blurb": "Filter URL parameters, the filter objects, a GET form, sort options, instant updates and mobile drawers.",
@@ -380,7 +420,7 @@
     },
     {
       "id": "pagination",
-      "level": 4,
+      "level": 6,
       "track": "discovery",
       "title": "Pagination, load more and infinite scroll",
       "blurb": "The paginate tag and its limits, numbered pages, load more, infinite scroll, the Back button and SEO.",
@@ -388,7 +428,7 @@
     },
     {
       "id": "stock",
-      "level": 4,
+      "level": 7,
       "track": "buying",
       "title": "Stock and pickup availability",
       "blurb": "What the theme knows about stock, honest stock messages, in-store pickup, and back-in-stock requests.",
@@ -396,7 +436,7 @@
     },
     {
       "id": "fulfillment",
-      "level": 4,
+      "level": 7,
       "track": "buying",
       "title": "Shipping, pickup and gift cards",
       "blurb": "What the theme can truthfully say about shipping, pickup and local delivery, plus gift card recipients and lines that don't ship.",
@@ -404,7 +444,7 @@
     },
     {
       "id": "discounts",
-      "level": 4,
+      "level": 7,
       "track": "buying",
       "title": "Discounts and the shipping bar",
       "blurb": "Cart-level discounts, line discounts, and a free-shipping threshold in the same unit as the cart.",
@@ -412,15 +452,15 @@
     },
     {
       "id": "upsells",
-      "level": 4,
+      "level": 7,
       "track": "buying",
       "title": "Upsells and recommendations",
       "blurb": "The Product Recommendations API, related vs. complementary, drawer upsells and one-click add.",
-      "tagline": "Six short parts, from Shopify\u2019s own recommendations to a one-click add in the cart drawer."
+      "tagline": "Six short parts, from Shopify’s own recommendations to a one-click add in the cart drawer."
     },
     {
       "id": "quickbuy",
-      "level": 4,
+      "level": 7,
       "track": "buying",
       "title": "Quick buy and quick view",
       "blurb": "Quick add, sizes on the card, a quick view dialog that reuses the product snippets, and a sticky add-to-cart bar.",
@@ -428,7 +468,7 @@
     },
     {
       "id": "recent",
-      "level": 4,
+      "level": 8,
       "track": "marketing",
       "title": "Recently viewed",
       "blurb": "Remembering handles in the browser, rendering real product cards, where to show them, and consent.",
@@ -436,7 +476,7 @@
     },
     {
       "id": "badges",
-      "level": 4,
+      "level": 8,
       "track": "marketing",
       "title": "Badges, banners and countdowns",
       "blurb": "Badges from product data, announcement bars, considerate popups, honest countdowns, promo tiles and press.",
@@ -444,7 +484,7 @@
     },
     {
       "id": "reviews",
-      "level": 4,
+      "level": 8,
       "track": "product",
       "title": "Product reviews",
       "blurb": "Where a rating actually comes from, drawing the summary from metafields, and leaving the written reviews to the app.",
@@ -452,7 +492,7 @@
     },
     {
       "id": "forms",
-      "level": 4,
+      "level": 8,
       "track": "marketing",
       "title": "Forms and theme UI patterns",
       "blurb": "Contact and newsletter forms, an accessible slideshow, considerate animation, blogs and lookbooks.",
@@ -460,7 +500,7 @@
     },
     {
       "id": "blog",
-      "level": 4,
+      "level": 8,
       "track": "marketing",
       "title": "Blog, article, and pages",
       "blurb": "The blog index, one article, comments, and a page whose body is the merchant's HTML.",
@@ -468,7 +508,7 @@
     },
     {
       "id": "apps",
-      "level": 4,
+      "level": 8,
       "track": "marketing",
       "title": "Where apps are allowed to render",
       "blurb": "App blocks, app sections, and app embeds, and the theme tags you leave alone so they can.",
@@ -476,7 +516,7 @@
     },
     {
       "id": "accounts",
-      "level": 4,
+      "level": 8,
       "track": "marketing",
       "title": "Customer accounts",
       "blurb": "The shopify-account component, what Liquid still knows about a signed-in customer, and why new themes don't ship the old customers templates.",
@@ -484,15 +524,15 @@
     },
     {
       "id": "markets",
-      "level": 5,
+      "level": 9,
       "track": "marketing",
       "title": "Markets, languages and RTL",
-      "blurb": "Markets from the theme\u2019s side, the localization form, locale files and t, translated content, right-to-left layouts.",
+      "blurb": "Markets from the theme’s side, the localization form, locale files and t, translated content, right-to-left layouts.",
       "tagline": "Six short parts on selling in other countries, currencies and languages."
     },
     {
       "id": "b2b",
-      "level": 5,
+      "level": 9,
       "track": "buying",
       "title": "B2B companies and catalogs",
       "blurb": "Companies, locations, the location picker, and why the catalog price is already on variant.price.",
@@ -500,7 +540,7 @@
     },
     {
       "id": "plans",
-      "level": 5,
+      "level": 9,
       "track": "buying",
       "title": "Selling plans",
       "blurb": "Subscriptions, pre-orders and try before you buy: the Liquid objects, the picker, prices and the cart line.",
@@ -508,7 +548,7 @@
     },
     {
       "id": "quantity",
-      "level": 5,
+      "level": 9,
       "track": "buying",
       "title": "Quantity rules and volume pricing",
       "blurb": "B2B minimums, maximums and steps; price breaks; rules in the cart; a quick order list.",
@@ -516,7 +556,7 @@
     },
     {
       "id": "security",
-      "level": 6,
+      "level": 10,
       "track": "quality",
       "title": "Theme security",
       "blurb": "Escaping for every context, values shoppers control, safe JavaScript, third-party scripts, checkout and secrets.",
@@ -524,7 +564,7 @@
     },
     {
       "id": "seo",
-      "level": 6,
+      "level": 10,
       "track": "quality",
       "title": "SEO",
       "blurb": "Titles, descriptions, canonical URLs, structured data, hreflang and the social image.",
@@ -532,7 +572,7 @@
     },
     {
       "id": "theme-check",
-      "level": 6,
+      "level": 10,
       "track": "quality",
       "title": "Theme Check",
       "blurb": "The Shopify CLI report, the checks these lessons already named, and a disable that covers one line.",
@@ -540,11 +580,59 @@
     },
     {
       "id": "horizon",
-      "level": 6,
+      "level": 10,
       "track": "projects",
       "title": "Client themes from Figma, on Horizon",
-      "blurb": "Horizon\u2019s licence, project setup, auditing a Figma design, design tokens, custom sections, safe overrides, updates and handover.",
-      "tagline": "Seven short parts on building a merchant\u2019s custom theme on Horizon without losing its updates."
+      "blurb": "Horizon’s licence, project setup, auditing a Figma design, design tokens, custom sections, safe overrides, updates and handover.",
+      "tagline": "Seven short parts on building a merchant’s custom theme on Horizon without losing its updates."
+    },
+    {
+      "id": "graphql",
+      "level": 11,
+      "track": "platform",
+      "title": "GraphQL",
+      "blurb": "A query's shape, the GraphiQL app on a development store, variables, the two kinds of error, and one tag you can see in the admin.",
+      "tagline": "Eight short parts, from an empty query pane to a tag on a product you can open."
+    },
+    {
+      "id": "storefront",
+      "level": 11,
+      "track": "platform",
+      "title": "The Storefront API",
+      "blurb": "A public token, one page, a product, a cart, a second line, and a checkout URL you open and leave.",
+      "tagline": "Eight short parts, from a public token to a checkout you do not pay for."
+    },
+    {
+      "id": "app-build",
+      "level": 12,
+      "track": "platform",
+      "title": "An app",
+      "blurb": "Shopify CLI scaffolds a React Router app, the session reads the shop name, a form adds a tag, and a product create prints in the terminal.",
+      "tagline": "Seven short parts, from shopify app init to a tag and an event on your development store."
+    },
+    {
+      "id": "theme-extension",
+      "level": 13,
+      "track": "platform",
+      "title": "A theme app extension",
+      "blurb": "Generate a theme app extension on the same app, fill the rating metafield, print the product title, and turn on the embed if the CLI wrote one.",
+      "tagline": "Five short parts, from the generator to a block in the theme editor."
+    },
+    {
+      "id": "checkout-extension",
+      "level": 13,
+      "track": "platform",
+      "title": "A checkout block",
+      "blurb": "Generate a checkout UI extension, preview the block, and change the sentence it already shows.",
+      "tagline": "Four short parts, from the CLI template to a sentence in checkout."
+    },
+    {
+      "id": "function-extension",
+      "level": 13,
+      "track": "platform",
+      "title": "A discount function",
+      "blurb": "Generate a Discount function, read the input query, and create the discount in the admin.",
+      "tagline": "Four short parts, from the generator to a discount you can see on a cart."
     }
   ]
 }

@@ -15,4 +15,4 @@ description: "One h1, limit 1, the shared form and card, and a template that onl
 <li><strong>The JSON template lists sections and an order.</strong> The loops stay in the section files.</li>
 </ul>
 
-<p>Next on the path: <a href="../../variants/options-values-and-variants/">The variant switcher</a>.</p>
+<p>That's the series. That completes level 5. Next on the path, level 6: <a href="../../variants/options-values-and-variants/">The variant switcher</a>.</p>

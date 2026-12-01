@@ -82,4 +82,4 @@ description: "Wholesale buyers don't want to pick one size at a time. A quick or
 <li><strong>Quick order lists paginate variants</strong> and send one <code>update.js</code>.</li>
 <li><strong>The cart is the final word</strong>; handle its errors.</li>
 </ul>
-<p>That's the series. That completes level 5. Next on the path, level 6: <a href="../../security/liquid-doesnt-escape-for-you/">Theme security</a>.</p>
+<p>That's the series. That completes level 9. Next on the path, level 10: <a href="../../security/liquid-doesnt-escape-for-you/">Theme security</a>.</p>

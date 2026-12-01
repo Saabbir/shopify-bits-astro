@@ -70,4 +70,4 @@ window.location.pathname + '?section_id=…'      // "this page", in JavaScript<
 <li><strong>Escape everything you print into JSON with <code>| json</code>.</strong></li>
 <li><strong>Nothing secret in theme code.</strong> Ever.</li>
 </ul>
-<p>That's the series. You've gone from a plain search URL to every way a theme talks to Shopify without reloading the page. That completes level 3. Next on the path: <a href="../../sliders/which-kind-of-movement/">Sliders and carousels</a>.</p>
+<p>That's the series. You've gone from a plain search URL to every way a theme talks to Shopify without reloading the page. That completes level 3. Next on the path, level 4: <a href="../../sliders/which-kind-of-movement/">Sliders and carousels</a>.</p>

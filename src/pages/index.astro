@@ -22,7 +22,7 @@ const legacyUrls = Object.fromEntries(Object.entries(legacy).map(([k, v]) => [k,
     <p class="resume" id="resume" hidden></p>
 
     <h2>The learning path</h2>
-    <p>The series run in order, and Next at the end of each one takes you to the next. New to Shopify themes? Start at level 1. Level 2 starts with the files a URL is rendered from, then the storefront series. The APIs they are built on are level 3.</p>
+    <p>The series run in order, and Next at the end of each one takes you to the next. New to Shopify themes? Start at level 1. Level 2 starts with the files a URL is rendered from, then the storefront series. The APIs they are built on are level 3. Level 11 leaves the theme and runs queries against a development store. Level 12 builds an app on that store, and level 13 adds the extensions that app owns.</p>
     <div class="path">
       {levels.map((l) => (
         <div class="lvl">
@@ -80,8 +80,11 @@ const legacyUrls = Object.fromEntries(Object.entries(legacy).map(([k, v]) => [k,
       for (const card of cards) card.style.minHeight = '';
       const columns = getComputedStyle(path).gridTemplateColumns.split(' ').filter(Boolean).length;
       if (columns < 2) return;
-      const height = Math.max(...cards.map((card) => card.offsetHeight));
-      for (const card of cards) card.style.minHeight = `${height}px`;
+      for (let i = 0; i < cards.length; i += columns) {
+        const row = cards.slice(i, i + columns);
+        const height = Math.max(...row.map((card) => card.offsetHeight));
+        for (const card of row) card.style.minHeight = `${height}px`;
+      }
     };
     fitCards();
     window.addEventListener('resize', fitCards);

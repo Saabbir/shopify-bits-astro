@@ -16,4 +16,4 @@ description: "Blocks, scroll-snap, type=button, a reserved ratio, and one listen
 <li><strong>Fade, loop, and autoplay use <code>theme-swiper</code></strong> from the Sliders series, not a second script.</li>
 </ul>
 
-<p>Next on the path: <a href="../../multicolumn/what-the-section-is-for/">Multicolumn</a>.</p>
+<p>That's the series. That completes level 4. Next on the path, level 5: <a href="../../multicolumn/what-the-section-is-for/">Multicolumn</a>.</p>
